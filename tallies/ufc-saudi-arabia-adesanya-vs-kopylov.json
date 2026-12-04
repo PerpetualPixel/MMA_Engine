@@ -1,0 +1,317 @@
+{
+  "event_name": "UFC Fight Night: Adesanya vs. Kopylov",
+  "source_url": "",
+  "notes": "Hand-transcribed from the UFC Predictions Tracker's pre-event roundup for UFC Saudi Arabia (The Venue, Riyadh, 5 Dec 2026). The roundup was available only as a spoken transcript, which reports headcounts and never channel names, so it cannot be ingested as named picks — see src/mma_engine/tallies.py. Every count below is a number the host stated; fighter spellings were corrected against the official card. Panels this card: 8 best predictors, 8 best favorite-pickers, 8 best underdog-pickers and 4 to 5 best method predictors. The host covered 14 bouts; the official card carries 15. Spivac vs Pinto is not here because he did not read picks for it.",
+  "fights": [
+    {
+      "fighter_a": "Anvarbek Daniyalbekov",
+      "fighter_b": "Robert Bryczek",
+      "card_order": 0,
+      "moneyline": { "channels": 65, "counts": { "a": 58 } },
+      "method": {
+        "channels": 41,
+        "counts": { "a": { "ko_tko": 14, "decision": 23 }, "b": { "ko_tko": 2, "decision": 2 } }
+      },
+      "odds": {
+        "a": { "moneyline": "-245" },
+        "b": { "moneyline": "+190" }
+      },
+      "sharps": { "a": { "predictors": [6, 7], "favorites": [6, 7], "underdogs": [6, 7] } },
+      "method_sharps": { "counts": { "a_decision": [2, 4] } },
+      "notes": [
+        "Middleweight; Daniyalbekov's UFC debut. Added late, so only 65 channels and 41 method votes, and no method prices are posted yet.",
+        "The panels were part-reported here (7 of 8 in each), which is why they read out of 7."
+      ]
+    },
+    {
+      "fighter_a": "Marco Tulio",
+      "fighter_b": "Jun Yong Park",
+      "card_order": 1,
+      "moneyline": { "channels": 84, "counts": { "a": 63 } },
+      "method": {
+        "channels": 56,
+        "counts": { "a": { "ko_tko": 15, "decision": 24 }, "b": { "ko_tko": 1, "decision": 16 } }
+      },
+      "odds": {
+        "a": { "moneyline": "-180", "ko_tko": "+160" },
+        "b": { "moneyline": "+150" }
+      },
+      "sharps": { "a": { "predictors": [6, 8], "favorites": [6, 8], "underdogs": [6, 8] } },
+      "method_sharps": { "counts": { "b_decision": [4, 5] } },
+      "notes": ["Middleweight. 75% of the field and all three panels are on Tulio, but 4 of 5 best method predictors have Park by decision — and the oddsmakers have Tulio by KO. Three different reads on one fight."]
+    },
+    {
+      "fighter_a": "Pavel Andrusca",
+      "fighter_b": "Mahammadali Osmanli",
+      "card_order": 2,
+      "moneyline": { "channels": 83, "counts": { "a": 64 } },
+      "method": {
+        "channels": 52,
+        "counts": {
+          "a": { "ko_tko": 10, "submission": 2, "decision": 31 },
+          "b": { "ko_tko": 5, "submission": 3, "decision": 1 }
+        }
+      },
+      "odds": {
+        "a": { "moneyline": "-135", "decision": "+200" },
+        "b": { "moneyline": "+115" }
+      },
+      "sharps": {
+        "a": { "predictors": [5, 8], "favorites": [5, 8], "underdogs": [4, 8] },
+        "b": { "underdogs": [4, 8] }
+      },
+      "method_sharps": { "counts": { "a_decision": [2, 4], "b_ko_tko": [1, 4], "b_submission": [1, 4] } },
+      "notes": ["Bantamweight. The field is 77% Andrusca but the best underdog-pickers split 4-4 and the method panel splits two ways."]
+    },
+    {
+      "fighter_a": "Bruno Silva",
+      "fighter_b": "Jafel Filho",
+      "card_order": 3,
+      "moneyline": { "channels": 83, "counts": { "b": 44 } },
+      "method": {
+        "channels": 54,
+        "counts": {
+          "a": { "ko_tko": 9, "submission": 3, "decision": 13 },
+          "b": { "submission": 27, "decision": 2 }
+        }
+      },
+      "odds": {
+        "a": { "moneyline": "+110" },
+        "b": { "moneyline": "-135", "submission": "+270", "decision": "+230" }
+      },
+      "sharps": {
+        "a": { "underdogs": [4, 8] },
+        "b": { "predictors": [5, 8], "favorites": [5, 8] }
+      },
+      "method_sharps": { "counts": { "a_decision": [2, 5], "a_ko_tko": [1, 5] } },
+      "notes": ["Flyweight, close everywhere. The field's single most-picked method is Filho by submission (half of all votes) at +270, while the oddsmakers make his decision the likeliest outcome at +230 on two votes."]
+    },
+    {
+      "fighter_a": "Modestino Rodrigues",
+      "fighter_b": "Matthieu Duclos",
+      "card_order": 4,
+      "moneyline": { "channels": 78, "counts": { "b": 50 } },
+      "method": {
+        "channels": 51,
+        "counts": { "a": { "ko_tko": 20 }, "b": { "ko_tko": 27, "decision": 4 } }
+      },
+      "odds": {
+        "a": { "moneyline": "+110" },
+        "b": { "moneyline": "-130" }
+      },
+      "sharps": {
+        "a": { "underdogs": [2, 8] },
+        "b": { "predictors": [6, 8], "favorites": [6, 8] }
+      },
+      "method_sharps": { "counts": { "b_ko_tko": [5, 5] } },
+      "notes": [
+        "Middleweight; Rodrigues's UFC debut. 92% of the method votes are a KO either way and all 5 best method predictors have Duclos landing it.",
+        "No method prices were read out for this bout."
+      ]
+    },
+    {
+      "fighter_a": "Mateusz Rebecki",
+      "fighter_b": "Elves Brener",
+      "card_order": 5,
+      "moneyline": { "channels": 80, "counts": { "a": 46 } },
+      "method": {
+        "channels": 50,
+        "counts": {
+          "a": { "ko_tko": 3, "decision": 29 },
+          "b": { "ko_tko": 6, "submission": 2, "decision": 10 }
+        }
+      },
+      "odds": {
+        "a": { "moneyline": "-130", "decision": "+240" },
+        "b": { "moneyline": "+110", "decision": "+310" }
+      },
+      "sharps": {
+        "a": { "predictors": [4, 8], "favorites": [4, 8] },
+        "b": { "predictors": [4, 8], "favorites": [4, 8], "underdogs": [5, 8] }
+      },
+      "method_sharps": { "counts": { "a_decision": [3, 5], "b_decision": [2, 5] } },
+      "notes": ["Lightweight. The best predictors and best favorite-pickers split exactly 4-4, and every best method predictor expects the scorecards either way."]
+    },
+    {
+      "fighter_a": "Abdul Hussein",
+      "fighter_b": "Hecher Sosa",
+      "card_order": 6,
+      "moneyline": { "channels": 82, "counts": { "a": 56 } },
+      "method": {
+        "channels": 55,
+        "counts": {
+          "a": { "ko_tko": 9, "submission": 8, "decision": 21 },
+          "b": { "ko_tko": 1, "decision": 16 }
+        }
+      },
+      "odds": {
+        "a": { "moneyline": "-185", "decision": "+195" },
+        "b": { "moneyline": "+155" }
+      },
+      "sharps": {
+        "a": { "predictors": [7, 8], "favorites": [7, 8], "underdogs": [6, 8] },
+        "b": { "underdogs": [2, 8] }
+      },
+      "method_sharps": { "counts": { "a_decision": [3, 5] } },
+      "notes": ["Bantamweight. The host's first best bet: 7 of 8 best predictors and best favorite-pickers on Hussein, and his decision pays +195 against a -185 moneyline."]
+    },
+    {
+      "fighter_a": "Uran Satybaldiev",
+      "fighter_b": "Ivan Gnizditskiy",
+      "card_order": 7,
+      "moneyline": { "channels": 82, "counts": { "a": 47 } },
+      "method": {
+        "channels": 46,
+        "counts": {
+          "a": { "ko_tko": 13, "submission": 7, "decision": 7 },
+          "b": { "ko_tko": 16, "submission": 1, "decision": 2 }
+        }
+      },
+      "odds": {
+        "a": { "moneyline": "-145", "ko_tko": "+255" },
+        "b": { "moneyline": "+125", "ko_tko": "+250" }
+      },
+      "sharps": {
+        "a": { "predictors": [6, 8], "favorites": [6, 8], "underdogs": [7, 8] },
+        "b": { "underdogs": [1, 8] }
+      },
+      "method_sharps": { "counts": { "a_ko_tko": [4, 4] } },
+      "notes": [
+        "Light heavyweight prelim headliner; Gnizditskiy's UFC debut at 7-0.",
+        "The host's second best bet: every panel on Satybaldiev, all 4 best method predictors on his KO at +255. The field's single most-picked method is the other man's KO, and the oddsmakers price the two within five cents of each other."
+      ]
+    },
+    {
+      "fighter_a": "Magomed Tuchalov",
+      "fighter_b": "Ion Cutelaba",
+      "card_order": 8,
+      "moneyline": { "channels": 82, "counts": { "a": 48 } },
+      "method": {
+        "channels": 51,
+        "counts": {
+          "a": { "ko_tko": 15, "decision": 16 },
+          "b": { "ko_tko": 4, "submission": 10, "decision": 6 }
+        }
+      },
+      "odds": {
+        "a": { "moneyline": "-180", "ko_tko": "+250", "submission": "+305" },
+        "b": { "moneyline": "+150" }
+      },
+      "sharps": {
+        "a": { "predictors": [5, 8], "favorites": [5, 8] },
+        "b": { "underdogs": [4, 8] }
+      },
+      "method_sharps": { "counts": { "a_decision": [3, 5] } },
+      "notes": [
+        "Light heavyweight; opens the main card.",
+        "FLAG — the host gave this method split without stating its total, so the usual reconciliation check could not run; 51 is the sum of the counts he read out.",
+        "The oddsmakers rate a Tuchalov submission at +305 second-likeliest; not one channel picked it."
+      ]
+    },
+    {
+      "fighter_a": "Mairon Santos",
+      "fighter_b": "Akbar Abdullaev",
+      "card_order": 9,
+      "moneyline": { "channels": 82, "counts": { "b": 75 } },
+      "method": {
+        "channels": 54,
+        "counts": {
+          "a": { "ko_tko": 1, "decision": 2 },
+          "b": { "ko_tko": 33, "submission": 4, "decision": 14 }
+        }
+      },
+      "odds": {
+        "a": { "moneyline": "+260" },
+        "b": { "moneyline": "-325", "ko_tko": "-110" }
+      },
+      "sharps": {
+        "a": { "underdogs": [1, 8] },
+        "b": { "predictors": [8, 8], "favorites": [8, 8] }
+      },
+      "method_sharps": { "counts": { "b_ko_tko": [3, 5] } },
+      "notes": ["Lightweight; Abdullaev's UFC debut and the biggest favorite on the card at -325. All 8 best predictors and all 8 best favorite-pickers are on him."]
+    },
+    {
+      "fighter_a": "Levan Chokheli",
+      "fighter_b": "Islam Dulatov",
+      "card_order": 10,
+      "moneyline": { "channels": 82, "counts": { "b": 71 } },
+      "method": {
+        "channels": 55,
+        "counts": {
+          "a": { "ko_tko": 5, "decision": 2 },
+          "b": { "ko_tko": 45, "submission": 1, "decision": 2 }
+        }
+      },
+      "odds": {
+        "a": { "moneyline": "+135" },
+        "b": { "moneyline": "-165", "ko_tko": "+115" }
+      },
+      "sharps": { "b": { "predictors": [7, 8], "favorites": [7, 8], "underdogs": [7, 8] } },
+      "method_sharps": { "counts": { "b_ko_tko": [4, 5] } },
+      "notes": ["Welterweight. The host's third best bet: Dulatov is 87% of the field and 7 of 8 on every panel, and his KO pays +115 against a -165 moneyline. 82% of all method votes are that KO."]
+    },
+    {
+      "fighter_a": "Luke Riley",
+      "fighter_b": "Gabriel Santos",
+      "card_order": 11,
+      "moneyline": { "channels": 82, "counts": { "a": 64 } },
+      "method": {
+        "channels": 54,
+        "counts": { "a": { "ko_tko": 31, "decision": 13 }, "b": { "decision": 10 } }
+      },
+      "odds": {
+        "a": { "moneyline": "-130" },
+        "b": { "moneyline": "+105" }
+      },
+      "sharps": {
+        "a": { "predictors": [4, 8], "favorites": [4, 8], "underdogs": [4, 8] },
+        "b": { "predictors": [4, 8], "favorites": [4, 8], "underdogs": [4, 8] }
+      },
+      "method_sharps": { "counts": { "b_decision": [3, 5] } },
+      "notes": [
+        "Featherweight. The field is 78% Riley while every sharp panel is split exactly 4-4 and 3 of 5 best method predictors have Santos by decision. Not one channel picked a submission.",
+        "The host called a Riley win the oddsmakers' likeliest outcome at +195 without saying by which method, so no method price is recorded."
+      ]
+    },
+    {
+      "fighter_a": "Ian Machado Garry",
+      "fighter_b": "Yaroslav Amosov",
+      "card_order": 12,
+      "moneyline": { "channels": 82, "counts": { "a": 59 } },
+      "method": {
+        "channels": 54,
+        "counts": { "a": { "ko_tko": 8, "decision": 34 }, "b": { "submission": 5, "decision": 7 } }
+      },
+      "odds": {
+        "a": { "moneyline": "-170", "decision": "+130" },
+        "b": { "moneyline": "+140" }
+      },
+      "sharps": {
+        "a": { "predictors": [4, 8], "favorites": [4, 8], "underdogs": [4, 8] },
+        "b": { "predictors": [4, 8], "favorites": [4, 8], "underdogs": [4, 8] }
+      },
+      "method_sharps": { "counts": { "a_decision": [3, 5] } },
+      "notes": ["Welterweight co-main, five rounds. Like the Riley fight: 72% of the field on Garry, every sharp panel split 4-4. Amosov is 30-1."]
+    },
+    {
+      "fighter_a": "Israel Adesanya",
+      "fighter_b": "Roman Kopylov",
+      "card_order": 13,
+      "moneyline": { "channels": 6, "counts": { "a": 3, "b": 3 } },
+      "method": {
+        "channels": 3,
+        "counts": { "a": { "decision": 2 }, "b": { "ko_tko": 1 } }
+      },
+      "odds": {
+        "a": { "moneyline": "-155" },
+        "b": { "moneyline": "+140" }
+      },
+      "notes": [
+        "Middleweight main event. Kopylov replaced Shara Magomedov, who withdrew ill, and the bout was announced an hour or two before the host recorded.",
+        "FLAG — this is almost no sample. Six channels on the winner, split 3-3, and three on the method. No best predictor and no best method predictor had posted, so no sharp panels are recorded and the 50% share rests on six votes. Treat it as a placeholder, not a consensus.",
+        "For what it is worth, against Magomedov the field had Adesanya at about 75%, the best predictors and best favorite-pickers 7 of 8, the best underdog-pickers 6 of 8, and 4 of 5 best method predictors had him by decision. That was a different opponent and is not counted here."
+      ]
+    }
+  ]
+}
