@@ -1556,6 +1556,13 @@ function straightCandidates(fight, floorDecimal, minShare = 0) {
       if (!odds || odds.decimal < floorDecimal) continue;
       // A long price on a pick almost nobody made is a dart, not a play.
       if ((option.consensus_pct ?? 0) < minShare) continue;
+      // A share needs a field behind it. A bout added hours before the
+      // roundup can be 3 votes split 2-1, which reads as a 67% consensus
+      // and sat in this band beside fights with seventy. Share alone
+      // cannot tell those apart, so a headcount nobody stated enough of
+      // is kept out of the betting shortlist — it still shows on every
+      // tab that is for reading the card rather than backing it.
+      if (isCounted(option) && option.pick_count < MIN_STRAIGHT_VOICES) continue;
       const strength = optionStrength(option);
       out.push({
         fight, marketLabel: market.label, selection: option.selection,
@@ -1581,6 +1588,10 @@ const FLOOR_CHOICES = [
 ];
 /* Consensus floors, shared by the Straights band and the parlay pool. */
 const SHARE_CHOICES = [50, 60, 70, 75, 80, 90];
+/* The fewest counted voices a tallied pick needs before its share is worth
+ * acting on. Well below LOCK.minVoices, which is for calling something a
+ * lock; this only keeps a near-empty sample out of the shortlist. */
+const MIN_STRAIGHT_VOICES = 10;
 const floorDecimalOf = (key) => americanToDecimal(parseAmerican(key === "+100" ? "+100" : key) ?? -200);
 
 function fmtAmerican(a) { return a > 0 ? `+${a}` : String(a); }
@@ -1647,7 +1658,7 @@ function renderStraights() {
 
   return controls
     + `<div class="count-note">Single bets only, ${esc(FLOOR_CHOICES.find((f) => f.key === s.floor)?.label.toLowerCase() ?? s.floor)},
-       backed by at least ${s.minShare}% of the market — ${entries.length} fight${entries.length === 1 ? "" : "s"} qualify.
+       backed by at least ${s.minShare}% of the market and at least ${MIN_STRAIGHT_VOICES} channels — ${entries.length} fight${entries.length === 1 ? "" : "s"} qualify.
        Prices are live where the feed carries the bout, otherwise the tracker board's own number for that method;
        picks with no price at all are left out rather than guessed at.
        Value = potential profit per $1 &times; the pick's strength/10.</div>`
