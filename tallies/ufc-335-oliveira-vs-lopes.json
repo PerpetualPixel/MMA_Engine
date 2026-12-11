@@ -1,0 +1,279 @@
+{
+  "event_name": "UFC 335: Oliveira vs. Lopes",
+  "source_url": "",
+  "notes": "Hand-transcribed from the UFC Predictions Tracker's pre-event roundup for UFC 335 (T-Mobile Arena, Las Vegas, 12 Dec 2026), the last card of 2026. The roundup was available only as a spoken transcript, which reports headcounts and never channel names, so it cannot be ingested as named picks — see src/mma_engine/tallies.py. Every count below is a number the host stated; fighter spellings were corrected against the official card. Panels this card: 8 best predictors, 6 best favorite-pickers, 7 to 8 best underdog-pickers and 4 to 6 best method predictors.",
+  "fights": [
+    {
+      "fighter_a": "Roque Conceicao",
+      "fighter_b": "Nilson Rojas",
+      "card_order": 0,
+      "moneyline": { "channels": 78, "counts": { "a": 68 } },
+      "method": {
+        "channels": 49,
+        "counts": {
+          "a": { "ko_tko": 16, "submission": 16, "decision": 10 },
+          "b": { "ko_tko": 3, "decision": 4 }
+        }
+      },
+      "odds": {
+        "a": { "moneyline": "-220", "ko_tko": "+275", "decision": "+275" },
+        "b": { "moneyline": "+180" }
+      },
+      "sharps": {
+        "a": { "predictors": [7, 8], "favorites": [6, 6] },
+        "b": { "underdogs": [2, 8] }
+      },
+      "method_sharps": { "counts": { "a_ko_tko": [3, 5] } },
+      "notes": [
+        "Flyweight; Conceicao's UFC debut. The host's first best bet, though he said he would stay on the moneyline until more method picks land.",
+        "FLAG — the host gave this method split without stating its total, so the usual reconciliation check could not run; 49 is the sum of the counts he read out."
+      ]
+    },
+    {
+      "fighter_a": "Angela Hill",
+      "fighter_b": "Shanelle Dyer",
+      "card_order": 1,
+      "moneyline": { "channels": 80, "counts": { "b": 70 } },
+      "method": {
+        "channels": 56,
+        "counts": { "a": { "decision": 4 }, "b": { "ko_tko": 3, "decision": 49 } }
+      },
+      "odds": {
+        "a": { "moneyline": "+215" },
+        "b": { "moneyline": "-265", "decision": "-107" }
+      },
+      "sharps": {
+        "a": { "underdogs": [3, 8] },
+        "b": { "predictors": [6, 8], "favorites": [5, 6] }
+      },
+      "method_sharps": { "counts": { "b_decision": [5, 6] } },
+      "notes": ["Women's strawweight. Hill is 41 and has 30 UFC fights; not one channel picked a submission, and 95% of the method votes are a decision."]
+    },
+    {
+      "fighter_a": "Malcolm Wellmaker",
+      "fighter_b": "John Yannis",
+      "card_order": 2,
+      "moneyline": { "channels": 77, "counts": { "a": 46 } },
+      "method": {
+        "channels": 54,
+        "counts": { "a": { "ko_tko": 24, "decision": 9 }, "b": { "ko_tko": 9, "decision": 12 } }
+      },
+      "odds": {
+        "a": { "moneyline": "-155", "ko_tko": "+170", "decision": "+305" },
+        "b": { "moneyline": "+130" }
+      },
+      "sharps": {
+        "a": { "predictors": [6, 8], "favorites": [4, 6] },
+        "b": { "underdogs": [1, 7] }
+      },
+      "method_sharps": { "counts": { "a_ko_tko": [3, 6], "a_decision": [2, 6] } },
+      "notes": ["Featherweight. Wellmaker is favoured off a three-fight losing streak; not one channel picked a submission."]
+    },
+    {
+      "fighter_a": "Jacqueline Cavalcanti",
+      "fighter_b": "Michelle Montague",
+      "card_order": 3,
+      "moneyline": { "channels": 78, "counts": { "b": 50 } },
+      "method": {
+        "channels": 54,
+        "counts": { "a": { "ko_tko": 2, "decision": 18 }, "b": { "submission": 5, "decision": 29 } }
+      },
+      "odds": {
+        "a": { "moneyline": "+135", "decision": "+195" },
+        "b": { "moneyline": "-165", "decision": "+180" }
+      },
+      "sharps": {
+        "a": { "underdogs": [3, 8] },
+        "b": { "predictors": [5, 8], "favorites": [4, 6] }
+      },
+      "method_sharps": { "counts": { "a_decision": [2, 4], "b_decision": [2, 4] } },
+      "notes": ["Women's bantamweight. Every best method predictor expects the scorecards, split 2-2 on who wins them."]
+    },
+    {
+      "fighter_a": "Quentin Pasley",
+      "fighter_b": "Junior Tafa",
+      "card_order": 4,
+      "moneyline": { "channels": 82, "counts": { "a": 78 } },
+      "method": {
+        "channels": 57,
+        "counts": { "a": { "ko_tko": 41, "submission": 13, "decision": 1 }, "b": { "ko_tko": 2 } }
+      },
+      "odds": {
+        "a": { "moneyline": "-350", "ko_tko": "+125", "submission": "+215" },
+        "b": { "moneyline": "+275" }
+      },
+      "sharps": {
+        "a": { "predictors": [7, 8], "favorites": [5, 6], "underdogs": [7, 8] },
+        "b": { "underdogs": [1, 8] }
+      },
+      "method_sharps": { "counts": { "a_ko_tko": [3, 6], "a_submission": [2, 6] } },
+      "notes": ["Light heavyweight; Pasley's UFC debut at 4-0. 98% of the method votes have him finishing it. The host named the single dissenting channel across all three panels as Bedtime MMA."]
+    },
+    {
+      "fighter_a": "Chris Gutierrez",
+      "fighter_b": "Cody Haddon",
+      "card_order": 5,
+      "moneyline": { "channels": 80, "counts": { "b": 74 } },
+      "method": {
+        "channels": 56,
+        "counts": { "a": { "decision": 1 }, "b": { "ko_tko": 6, "submission": 6, "decision": 43 } }
+      },
+      "odds": {
+        "a": { "moneyline": "+275" },
+        "b": { "moneyline": "-335", "decision": "+120", "submission": "+735" }
+      },
+      "sharps": { "b": { "predictors": [8, 8], "favorites": [6, 6], "underdogs": [7, 7] } },
+      "method_sharps": { "counts": { "b_decision": [3, 5], "b_submission": [2, 5] } },
+      "notes": ["Bantamweight. Every panel is 100% on Haddon. The two best method predictors taking his submission are betting against a +735 line — the longest price any sharp backs on this card."]
+    },
+    {
+      "fighter_a": "Chase Hooper",
+      "fighter_b": "Chris Padilla",
+      "card_order": 6,
+      "moneyline": { "channels": 82, "counts": { "b": 76 } },
+      "method": {
+        "channels": 55,
+        "counts": { "a": { "submission": 1, "decision": 2 }, "b": { "ko_tko": 48, "decision": 4 } }
+      },
+      "odds": {
+        "a": { "moneyline": "+150" },
+        "b": { "moneyline": "-185", "ko_tko": "+165" }
+      },
+      "sharps": {
+        "a": { "underdogs": [1, 8] },
+        "b": { "predictors": [8, 8], "favorites": [6, 6] }
+      },
+      "method_sharps": { "counts": { "b_ko_tko": [5, 6] } },
+      "notes": ["Lightweight. The host's favourite bet on the card: Padilla is 100% of the best predictors and best favorite-pickers, 87% of the method votes are his KO, and that pays +165 against a -185 moneyline."]
+    },
+    {
+      "fighter_a": "Kyler Phillips",
+      "fighter_b": "Ethyn Ewing",
+      "card_order": 7,
+      "moneyline": { "channels": 82, "counts": { "b": 78 } },
+      "method": {
+        "channels": 57,
+        "counts": { "a": { "decision": 2 }, "b": { "ko_tko": 18, "decision": 37 } }
+      },
+      "odds": {
+        "a": { "moneyline": "+225" },
+        "b": { "moneyline": "-280", "decision": "+115", "ko_tko": "+230" }
+      },
+      "sharps": {
+        "a": { "underdogs": [1, 8] },
+        "b": { "predictors": [8, 8], "favorites": [6, 6] }
+      },
+      "method_sharps": { "counts": { "b_decision": [4, 6], "b_ko_tko": [2, 6] } },
+      "notes": ["Bantamweight prelim headliner. Not one channel picked a submission."]
+    },
+    {
+      "fighter_a": "Damian Pinas",
+      "fighter_b": "Chris Ewert",
+      "card_order": 8,
+      "moneyline": { "channels": 82, "counts": { "a": 82 } },
+      "method": {
+        "channels": 62,
+        "counts": { "a": { "ko_tko": 62 } }
+      },
+      "odds": {
+        "a": { "moneyline": "-1080", "ko_tko": "-375" },
+        "b": { "moneyline": "+695" }
+      },
+      "notes": [
+        "Light heavyweight; opens the main card. Ewert took it late. At -1080 and +695 these are the widest prices the engine has recorded.",
+        "The most unanimous fight it has recorded too: all 82 channels on Pinas, and all 62 method votes the same method — his KO, at -375.",
+        "The host said every panel was 100% on him but gave no panel sizes for this bout, so no sharp or method-panel counts are recorded."
+      ]
+    },
+    {
+      "fighter_a": "King Green",
+      "fighter_b": "Jared Gordon",
+      "card_order": 9,
+      "moneyline": { "channels": 76, "counts": { "a": 71 } },
+      "method": {
+        "channels": 50,
+        "counts": {
+          "a": { "ko_tko": 23, "submission": 2, "decision": 22 },
+          "b": { "ko_tko": 1, "decision": 2 }
+        }
+      },
+      "odds": {
+        "a": { "moneyline": "-214", "ko_tko": "+175", "decision": "+240" },
+        "b": { "moneyline": "+195" }
+      },
+      "sharps": { "a": { "predictors": [8, 8], "favorites": [6, 6], "underdogs": [7, 7] } },
+      "method_sharps": { "counts": { "a_decision": [3, 5], "a_ko_tko": [2, 5] } },
+      "notes": [
+        "165 lb catchweight, and a rematch — their 2023 bout was a no contest after a clash of heads.",
+        "Every panel is 100% on Green but the method splits almost evenly, 23 KO against 22 decision. The host suggested splitting a bet across both rather than taking the moneyline.",
+        "He gave Green's moneyline as -214 here and -240 in his best-bets segment; -214 is used."
+      ]
+    },
+    {
+      "fighter_a": "Brandon Moreno",
+      "fighter_b": "Charles Johnson",
+      "card_order": 10,
+      "moneyline": { "channels": 81, "counts": { "a": 59 } },
+      "method": {
+        "channels": 59,
+        "counts": { "a": { "ko_tko": 4, "decision": 36 }, "b": { "ko_tko": 3, "decision": 16 } }
+      },
+      "odds": {
+        "a": { "moneyline": "-240", "decision": "-130" },
+        "b": { "moneyline": "+195" }
+      },
+      "sharps": {
+        "a": { "predictors": [6, 8], "favorites": [4, 6] },
+        "b": { "underdogs": [2, 8] }
+      },
+      "method_sharps": { "counts": { "a_decision": [4, 6] } },
+      "notes": ["Flyweight. 88% of the method votes are a decision and not one is a submission."]
+    },
+    {
+      "fighter_a": "Alex Pereira",
+      "fighter_b": "Sergei Pavlovich",
+      "card_order": 11,
+      "moneyline": { "channels": 83, "counts": { "b": 52 } },
+      "method": {
+        "channels": 61,
+        "counts": { "a": { "ko_tko": 21, "decision": 1 }, "b": { "ko_tko": 38, "decision": 1 } }
+      },
+      "odds": {
+        "a": { "moneyline": "+150", "ko_tko": "+220" },
+        "b": { "moneyline": "-185", "ko_tko": "-115" }
+      },
+      "sharps": { "a": { "predictors": [5, 8], "favorites": [4, 6], "underdogs": [5, 8] } },
+      "method_sharps": { "counts": { "a_ko_tko": [4, 6] } },
+      "notes": [
+        "Heavyweight co-main. The sharpest split on the card: Pavlovich is the favourite in odds and takes 63% of the field, but all three sharp panels and 4 of 6 best method predictors are on Pereira.",
+        "97% of the method votes have this ending by KO. Pereira's pays +220, Pavlovich's -115."
+      ]
+    },
+    {
+      "fighter_a": "Charles Oliveira",
+      "fighter_b": "Diego Lopes",
+      "card_order": 12,
+      "moneyline": { "channels": 83, "counts": { "a": 60 } },
+      "method": {
+        "channels": 55,
+        "counts": {
+          "a": { "ko_tko": 4, "submission": 13, "decision": 23 },
+          "b": { "ko_tko": 14, "decision": 1 }
+        }
+      },
+      "odds": {
+        "a": { "moneyline": "-150", "submission": "+315", "ko_tko": "+340", "decision": "+400" },
+        "b": { "moneyline": "+125", "ko_tko": "+320" }
+      },
+      "sharps": {
+        "a": { "predictors": [5, 8], "favorites": [5, 6] },
+        "b": { "underdogs": [3, 8] }
+      },
+      "method_sharps": { "counts": { "a_decision": [4, 6] } },
+      "notes": [
+        "Lightweight BMF title, main event; Lopes's lightweight debut.",
+        "The oddsmakers cannot separate Oliveira's three routes — submission +315, KO +340, decision +400 — while the field and 4 of 6 best method predictors all land on the decision, the longest of the three."
+      ]
+    }
+  ]
+}
