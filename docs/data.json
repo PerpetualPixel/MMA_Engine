@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T23:07:20+00:00",
+  "generated_at": "2026-12-11T12:40:34+00:00",
   "event": {
     "mode": "auto",
-    "name": "UFC Fight Night: Adesanya vs. Kopylov",
+    "name": "UFC 335: Oliveira vs. Lopes",
     "league": "ufc",
-    "date": "2026-12-05T15:00Z",
+    "date": "2026-12-12T22:00Z",
     "notes": "\"mode\": \"auto\" means every run resolves this itself — before config.json is even loaded, it asks ESPN for the soonest upcoming card, and if that differs from \"name\" below it rewrites \"name\"/\"league\"/\"date\", regenerates discovery.title_contains and discovery.search.queries from the new main event's fighters, and clears tracker.picks_videos (a stale roundup URL would just burn a download and a vision pass on the old event's deck). Once this week's card has happened, the next run rolls to whatever's next on its own — no manual retarget. \"name\"/\"league\"/\"date\" below are simply the last-resolved event; edit them by hand only if you delete \"mode\" and want to pin a specific card again (e.g. a Contender Series week, matched as a substring against ESPN's own event name — punctuation and case ignored, spelling not). \"league\" pins which scoreboard is searched (ufc / pfl); leave it empty to try UFC then PFL. Add more cards to the top-level \"events\" array to cover them in the same run — a PFL event the same weekend, say — and the dashboard puts a card selector at the top. If a run logs \"No ESPN card found\" (or, in auto mode, \"No upcoming event found\"), something's off with the league or the scoreboard is unreachable — nothing is filtered and off-card fights come back."
   },
   "totals": {
-    "fights": 14,
-    "picks": 1729,
+    "fights": 13,
+    "picks": 1769,
     "cappers": 0,
     "videos": 0,
-    "channels_tallied": 84
+    "channels_tallied": 83
   },
   "sources": [
     {
@@ -21,155 +21,20 @@
       "url": "",
       "capper_id": "",
       "capper": "Predictions tracker roundup (spoken tally)",
-      "title": "UFC Fight Night: Adesanya vs. Kopylov",
+      "title": "UFC 335: Oliveira vs. Lopes",
       "kind": "tracker_tally",
       "status": "ok",
-      "fights": 14,
+      "fights": 13,
       "pick_count": 0
     }
   ],
   "fights": [
     {
-      "fight_id": "park|tulio",
-      "display": "Marco Tulio vs Jun Yong Park",
-      "fighter_a": "Marco Tulio",
-      "fighter_b": "Jun Yong Park",
-      "pick_count": 140,
-      "capper_count": 84,
-      "markets": [
-        {
-          "bet_type": "moneyline",
-          "label": "Moneyline",
-          "total_weight": 210.0,
-          "pick_count": 84,
-          "options": [
-            {
-              "selection": "Marco Tulio",
-              "consensus_pct": 75.0,
-              "weight": 157.5,
-              "pick_count": 63,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "predictors": [
-                  6,
-                  8
-                ],
-                "favorites": [
-                  6,
-                  8
-                ],
-                "underdogs": [
-                  6,
-                  8
-                ]
-              }
-            },
-            {
-              "selection": "Jun Yong Park",
-              "consensus_pct": 25.0,
-              "weight": 52.5,
-              "pick_count": 21,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            }
-          ],
-          "source": "tally"
-        },
-        {
-          "bet_type": "method_of_victory",
-          "label": "Method of Victory",
-          "total_weight": 140.0,
-          "pick_count": 56,
-          "options": [
-            {
-              "selection": "Marco Tulio by Decision",
-              "consensus_pct": 42.9,
-              "weight": 60.0,
-              "pick_count": 24,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Jun Yong Park by Decision",
-              "consensus_pct": 28.6,
-              "weight": 40.0,
-              "pick_count": 16,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "method": [
-                  4,
-                  5
-                ]
-              }
-            },
-            {
-              "selection": "Marco Tulio by KO/TKO",
-              "consensus_pct": 26.8,
-              "weight": 37.5,
-              "pick_count": 15,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Jun Yong Park by KO/TKO",
-              "consensus_pct": 1.8,
-              "weight": 2.5,
-              "pick_count": 1,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            }
-          ],
-          "source": "tally"
-        }
-      ],
-      "source": "tally",
-      "card_order": 1,
-      "notes": [
-        "Middleweight. 75% of the field and all three panels are on Tulio, but 4 of 5 best method predictors have Park by decision — and the oddsmakers have Tulio by KO. Three different reads on one fight."
-      ],
-      "tally_source": {
-        "file": "ufc-saudi-arabia-adesanya-vs-kopylov.json",
-        "url": "",
-        "event_name": "UFC Fight Night: Adesanya vs. Kopylov"
-      },
-      "board_odds": {
-        "source": "tracker tally",
-        "video_id": "",
-        "a": {
-          "moneyline": "-180",
-          "ko_tko": "+160"
-        },
-        "b": {
-          "moneyline": "+150"
-        }
-      }
-    },
-    {
-      "fight_id": "filho|silva",
-      "display": "Bruno Silva vs Jafel Filho",
-      "fighter_a": "Bruno Silva",
-      "fighter_b": "Jafel Filho",
-      "pick_count": 137,
+      "fight_id": "pavlovich|pereira",
+      "display": "Alex Pereira vs Sergei Pavlovich",
+      "fighter_a": "Alex Pereira",
+      "fighter_b": "Sergei Pavlovich",
+      "pick_count": 144,
       "capper_count": 83,
       "markets": [
         {
@@ -179,57 +44,10 @@
           "pick_count": 83,
           "options": [
             {
-              "selection": "Jafel Filho",
-              "consensus_pct": 53.0,
-              "weight": 110.0,
-              "pick_count": 44,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "predictors": [
-                  5,
-                  8
-                ],
-                "favorites": [
-                  5,
-                  8
-                ]
-              }
-            },
-            {
-              "selection": "Bruno Silva",
-              "consensus_pct": 47.0,
-              "weight": 97.5,
-              "pick_count": 39,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "underdogs": [
-                  4,
-                  8
-                ]
-              }
-            }
-          ],
-          "source": "tally"
-        },
-        {
-          "bet_type": "method_of_victory",
-          "label": "Method of Victory",
-          "total_weight": 135.0,
-          "pick_count": 54,
-          "options": [
-            {
-              "selection": "Jafel Filho by Submission",
-              "consensus_pct": 50.0,
-              "weight": 67.5,
-              "pick_count": 27,
+              "selection": "Sergei Pavlovich",
+              "consensus_pct": 62.7,
+              "weight": 130.0,
+              "pick_count": 52,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -237,156 +55,8 @@
               "source": "tally"
             },
             {
-              "selection": "Bruno Silva by Decision",
-              "consensus_pct": 24.1,
-              "weight": 32.5,
-              "pick_count": 13,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "method": [
-                  2,
-                  5
-                ]
-              }
-            },
-            {
-              "selection": "Bruno Silva by KO/TKO",
-              "consensus_pct": 16.7,
-              "weight": 22.5,
-              "pick_count": 9,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "method": [
-                  1,
-                  5
-                ]
-              }
-            },
-            {
-              "selection": "Bruno Silva by Submission",
-              "consensus_pct": 5.6,
-              "weight": 7.5,
-              "pick_count": 3,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Jafel Filho by Decision",
-              "consensus_pct": 3.7,
-              "weight": 5.0,
-              "pick_count": 2,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            }
-          ],
-          "source": "tally"
-        }
-      ],
-      "source": "tally",
-      "card_order": 3,
-      "notes": [
-        "Flyweight, close everywhere. The field's single most-picked method is Filho by submission (half of all votes) at +270, while the oddsmakers make his decision the likeliest outcome at +230 on two votes."
-      ],
-      "tally_source": {
-        "file": "ufc-saudi-arabia-adesanya-vs-kopylov.json",
-        "url": "",
-        "event_name": "UFC Fight Night: Adesanya vs. Kopylov"
-      },
-      "board_odds": {
-        "source": "tracker tally",
-        "video_id": "",
-        "a": {
-          "moneyline": "+110"
-        },
-        "b": {
-          "moneyline": "-135",
-          "submission": "+270",
-          "decision": "+230"
-        }
-      }
-    },
-    {
-      "fight_id": "andrusca|osmanli",
-      "display": "Pavel Andrusca vs Mahammadali Osmanli",
-      "fighter_a": "Pavel Andrusca",
-      "fighter_b": "Mahammadali Osmanli",
-      "pick_count": 135,
-      "capper_count": 83,
-      "markets": [
-        {
-          "bet_type": "moneyline",
-          "label": "Moneyline",
-          "total_weight": 207.5,
-          "pick_count": 83,
-          "options": [
-            {
-              "selection": "Pavel Andrusca",
-              "consensus_pct": 77.1,
-              "weight": 160.0,
-              "pick_count": 64,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "predictors": [
-                  5,
-                  8
-                ],
-                "favorites": [
-                  5,
-                  8
-                ],
-                "underdogs": [
-                  4,
-                  8
-                ]
-              }
-            },
-            {
-              "selection": "Mahammadali Osmanli",
-              "consensus_pct": 22.9,
-              "weight": 47.5,
-              "pick_count": 19,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "underdogs": [
-                  4,
-                  8
-                ]
-              }
-            }
-          ],
-          "source": "tally"
-        },
-        {
-          "bet_type": "method_of_victory",
-          "label": "Method of Victory",
-          "total_weight": 130.0,
-          "pick_count": 52,
-          "options": [
-            {
-              "selection": "Pavel Andrusca by Decision",
-              "consensus_pct": 59.6,
+              "selection": "Alex Pereira",
+              "consensus_pct": 37.3,
               "weight": 77.5,
               "pick_count": 31,
               "avg_confidence": 5.0,
@@ -395,17 +65,34 @@
               "cappers": [],
               "source": "tally",
               "sharp": {
-                "method": [
-                  2,
-                  4
+                "predictors": [
+                  5,
+                  8
+                ],
+                "favorites": [
+                  4,
+                  6
+                ],
+                "underdogs": [
+                  5,
+                  8
                 ]
               }
-            },
+            }
+          ],
+          "source": "tally"
+        },
+        {
+          "bet_type": "method_of_victory",
+          "label": "Method of Victory",
+          "total_weight": 152.5,
+          "pick_count": 61,
+          "options": [
             {
-              "selection": "Pavel Andrusca by KO/TKO",
-              "consensus_pct": 19.2,
-              "weight": 25.0,
-              "pick_count": 10,
+              "selection": "Sergei Pavlovich by KO/TKO",
+              "consensus_pct": 62.3,
+              "weight": 95.0,
+              "pick_count": 38,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -413,10 +100,10 @@
               "source": "tally"
             },
             {
-              "selection": "Mahammadali Osmanli by KO/TKO",
-              "consensus_pct": 9.6,
-              "weight": 12.5,
-              "pick_count": 5,
+              "selection": "Alex Pereira by KO/TKO",
+              "consensus_pct": 34.4,
+              "weight": 52.5,
+              "pick_count": 21,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -424,33 +111,16 @@
               "source": "tally",
               "sharp": {
                 "method": [
-                  1,
-                  4
+                  4,
+                  6
                 ]
               }
             },
             {
-              "selection": "Mahammadali Osmanli by Submission",
-              "consensus_pct": 5.8,
-              "weight": 7.5,
-              "pick_count": 3,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "method": [
-                  1,
-                  4
-                ]
-              }
-            },
-            {
-              "selection": "Pavel Andrusca by Submission",
-              "consensus_pct": 3.8,
-              "weight": 5.0,
-              "pick_count": 2,
+              "selection": "Alex Pereira by Decision",
+              "consensus_pct": 1.6,
+              "weight": 2.5,
+              "pick_count": 1,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -458,8 +128,8 @@
               "source": "tally"
             },
             {
-              "selection": "Mahammadali Osmanli by Decision",
-              "consensus_pct": 1.9,
+              "selection": "Sergei Pavlovich by Decision",
+              "consensus_pct": 1.6,
               "weight": 2.5,
               "pick_count": 1,
               "avg_confidence": 5.0,
@@ -473,46 +143,48 @@
         }
       ],
       "source": "tally",
-      "card_order": 2,
+      "card_order": 11,
       "notes": [
-        "Bantamweight. The field is 77% Andrusca but the best underdog-pickers split 4-4 and the method panel splits two ways."
+        "Heavyweight co-main. The sharpest split on the card: Pavlovich is the favourite in odds and takes 63% of the field, but all three sharp panels and 4 of 6 best method predictors are on Pereira.",
+        "97% of the method votes have this ending by KO. Pereira's pays +220, Pavlovich's -115."
       ],
       "tally_source": {
-        "file": "ufc-saudi-arabia-adesanya-vs-kopylov.json",
+        "file": "ufc-335-oliveira-vs-lopes.json",
         "url": "",
-        "event_name": "UFC Fight Night: Adesanya vs. Kopylov"
+        "event_name": "UFC 335: Oliveira vs. Lopes"
       },
       "board_odds": {
         "source": "tracker tally",
         "video_id": "",
         "a": {
-          "moneyline": "-135",
-          "decision": "+200"
+          "moneyline": "+150",
+          "ko_tko": "+220"
         },
         "b": {
-          "moneyline": "+115"
+          "moneyline": "-185",
+          "ko_tko": "-115"
         }
       }
     },
     {
-      "fight_id": "hussein|sosa",
-      "display": "Abdul Hussein vs Hecher Sosa",
-      "fighter_a": "Abdul Hussein",
-      "fighter_b": "Hecher Sosa",
-      "pick_count": 137,
-      "capper_count": 82,
+      "fight_id": "lopes|oliveira",
+      "display": "Charles Oliveira vs Diego Lopes",
+      "fighter_a": "Charles Oliveira",
+      "fighter_b": "Diego Lopes",
+      "pick_count": 138,
+      "capper_count": 83,
       "markets": [
         {
           "bet_type": "moneyline",
           "label": "Moneyline",
-          "total_weight": 205.0,
-          "pick_count": 82,
+          "total_weight": 207.5,
+          "pick_count": 83,
           "options": [
             {
-              "selection": "Abdul Hussein",
-              "consensus_pct": 68.3,
-              "weight": 140.0,
-              "pick_count": 56,
+              "selection": "Charles Oliveira",
+              "consensus_pct": 72.3,
+              "weight": 150.0,
+              "pick_count": 60,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -520,24 +192,20 @@
               "source": "tally",
               "sharp": {
                 "predictors": [
-                  7,
+                  5,
                   8
                 ],
                 "favorites": [
-                  7,
-                  8
-                ],
-                "underdogs": [
-                  6,
-                  8
+                  5,
+                  6
                 ]
               }
             },
             {
-              "selection": "Hecher Sosa",
-              "consensus_pct": 31.7,
-              "weight": 65.0,
-              "pick_count": 26,
+              "selection": "Diego Lopes",
+              "consensus_pct": 27.7,
+              "weight": 57.5,
+              "pick_count": 23,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -545,7 +213,7 @@
               "source": "tally",
               "sharp": {
                 "underdogs": [
-                  2,
+                  3,
                   8
                 ]
               }
@@ -560,10 +228,239 @@
           "pick_count": 55,
           "options": [
             {
-              "selection": "Abdul Hussein by Decision",
-              "consensus_pct": 38.2,
-              "weight": 52.5,
-              "pick_count": 21,
+              "selection": "Charles Oliveira by Decision",
+              "consensus_pct": 41.8,
+              "weight": 57.5,
+              "pick_count": 23,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "method": [
+                  4,
+                  6
+                ]
+              }
+            },
+            {
+              "selection": "Diego Lopes by KO/TKO",
+              "consensus_pct": 25.5,
+              "weight": 35.0,
+              "pick_count": 14,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            },
+            {
+              "selection": "Charles Oliveira by Submission",
+              "consensus_pct": 23.6,
+              "weight": 32.5,
+              "pick_count": 13,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            },
+            {
+              "selection": "Charles Oliveira by KO/TKO",
+              "consensus_pct": 7.3,
+              "weight": 10.0,
+              "pick_count": 4,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            },
+            {
+              "selection": "Diego Lopes by Decision",
+              "consensus_pct": 1.8,
+              "weight": 2.5,
+              "pick_count": 1,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            }
+          ],
+          "source": "tally"
+        }
+      ],
+      "source": "tally",
+      "card_order": 12,
+      "notes": [
+        "Lightweight BMF title, main event; Lopes's lightweight debut.",
+        "The oddsmakers cannot separate Oliveira's three routes — submission +315, KO +340, decision +400 — while the field and 4 of 6 best method predictors all land on the decision, the longest of the three."
+      ],
+      "tally_source": {
+        "file": "ufc-335-oliveira-vs-lopes.json",
+        "url": "",
+        "event_name": "UFC 335: Oliveira vs. Lopes"
+      },
+      "board_odds": {
+        "source": "tracker tally",
+        "video_id": "",
+        "a": {
+          "moneyline": "-150",
+          "submission": "+315",
+          "ko_tko": "+340",
+          "decision": "+400"
+        },
+        "b": {
+          "moneyline": "+125",
+          "ko_tko": "+320"
+        }
+      }
+    },
+    {
+      "fight_id": "ewert|pinas",
+      "display": "Damian Pinas vs Chris Ewert",
+      "fighter_a": "Damian Pinas",
+      "fighter_b": "Chris Ewert",
+      "pick_count": 144,
+      "capper_count": 82,
+      "markets": [
+        {
+          "bet_type": "moneyline",
+          "label": "Moneyline",
+          "total_weight": 205.0,
+          "pick_count": 82,
+          "options": [
+            {
+              "selection": "Damian Pinas",
+              "consensus_pct": 100.0,
+              "weight": 205.0,
+              "pick_count": 82,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            }
+          ],
+          "source": "tally"
+        },
+        {
+          "bet_type": "method_of_victory",
+          "label": "Method of Victory",
+          "total_weight": 155.0,
+          "pick_count": 62,
+          "options": [
+            {
+              "selection": "Damian Pinas by KO/TKO",
+              "consensus_pct": 100.0,
+              "weight": 155.0,
+              "pick_count": 62,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            }
+          ],
+          "source": "tally"
+        }
+      ],
+      "source": "tally",
+      "card_order": 8,
+      "notes": [
+        "Light heavyweight; opens the main card. Ewert took it late. At -1080 and +695 these are the widest prices the engine has recorded.",
+        "The most unanimous fight it has recorded too: all 82 channels on Pinas, and all 62 method votes the same method — his KO, at -375.",
+        "The host said every panel was 100% on him but gave no panel sizes for this bout, so no sharp or method-panel counts are recorded."
+      ],
+      "tally_source": {
+        "file": "ufc-335-oliveira-vs-lopes.json",
+        "url": "",
+        "event_name": "UFC 335: Oliveira vs. Lopes"
+      },
+      "board_odds": {
+        "source": "tracker tally",
+        "video_id": "",
+        "a": {
+          "moneyline": "-1080",
+          "ko_tko": "-375"
+        },
+        "b": {
+          "moneyline": "+695"
+        }
+      }
+    },
+    {
+      "fight_id": "pasley|tafa",
+      "display": "Quentin Pasley vs Junior Tafa",
+      "fighter_a": "Quentin Pasley",
+      "fighter_b": "Junior Tafa",
+      "pick_count": 139,
+      "capper_count": 82,
+      "markets": [
+        {
+          "bet_type": "moneyline",
+          "label": "Moneyline",
+          "total_weight": 205.0,
+          "pick_count": 82,
+          "options": [
+            {
+              "selection": "Quentin Pasley",
+              "consensus_pct": 95.1,
+              "weight": 195.0,
+              "pick_count": 78,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "predictors": [
+                  7,
+                  8
+                ],
+                "favorites": [
+                  5,
+                  6
+                ],
+                "underdogs": [
+                  7,
+                  8
+                ]
+              }
+            },
+            {
+              "selection": "Junior Tafa",
+              "consensus_pct": 4.9,
+              "weight": 10.0,
+              "pick_count": 4,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "underdogs": [
+                  1,
+                  8
+                ]
+              }
+            }
+          ],
+          "source": "tally"
+        },
+        {
+          "bet_type": "method_of_victory",
+          "label": "Method of Victory",
+          "total_weight": 142.5,
+          "pick_count": 57,
+          "options": [
+            {
+              "selection": "Quentin Pasley by KO/TKO",
+              "consensus_pct": 71.9,
+              "weight": 102.5,
+              "pick_count": 41,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -572,15 +469,32 @@
               "sharp": {
                 "method": [
                   3,
-                  5
+                  6
                 ]
               }
             },
             {
-              "selection": "Hecher Sosa by Decision",
-              "consensus_pct": 29.1,
-              "weight": 40.0,
-              "pick_count": 16,
+              "selection": "Quentin Pasley by Submission",
+              "consensus_pct": 22.8,
+              "weight": 32.5,
+              "pick_count": 13,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "method": [
+                  2,
+                  6
+                ]
+              }
+            },
+            {
+              "selection": "Junior Tafa by KO/TKO",
+              "consensus_pct": 3.5,
+              "weight": 5.0,
+              "pick_count": 2,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -588,10 +502,259 @@
               "source": "tally"
             },
             {
-              "selection": "Abdul Hussein by KO/TKO",
-              "consensus_pct": 16.4,
-              "weight": 22.5,
-              "pick_count": 9,
+              "selection": "Quentin Pasley by Decision",
+              "consensus_pct": 1.8,
+              "weight": 2.5,
+              "pick_count": 1,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            }
+          ],
+          "source": "tally"
+        }
+      ],
+      "source": "tally",
+      "card_order": 4,
+      "notes": [
+        "Light heavyweight; Pasley's UFC debut at 4-0. 98% of the method votes have him finishing it. The host named the single dissenting channel across all three panels as Bedtime MMA."
+      ],
+      "tally_source": {
+        "file": "ufc-335-oliveira-vs-lopes.json",
+        "url": "",
+        "event_name": "UFC 335: Oliveira vs. Lopes"
+      },
+      "board_odds": {
+        "source": "tracker tally",
+        "video_id": "",
+        "a": {
+          "moneyline": "-350",
+          "ko_tko": "+125",
+          "submission": "+215"
+        },
+        "b": {
+          "moneyline": "+275"
+        }
+      }
+    },
+    {
+      "fight_id": "ewing|phillips",
+      "display": "Kyler Phillips vs Ethyn Ewing",
+      "fighter_a": "Kyler Phillips",
+      "fighter_b": "Ethyn Ewing",
+      "pick_count": 139,
+      "capper_count": 82,
+      "markets": [
+        {
+          "bet_type": "moneyline",
+          "label": "Moneyline",
+          "total_weight": 205.0,
+          "pick_count": 82,
+          "options": [
+            {
+              "selection": "Ethyn Ewing",
+              "consensus_pct": 95.1,
+              "weight": 195.0,
+              "pick_count": 78,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "predictors": [
+                  8,
+                  8
+                ],
+                "favorites": [
+                  6,
+                  6
+                ]
+              }
+            },
+            {
+              "selection": "Kyler Phillips",
+              "consensus_pct": 4.9,
+              "weight": 10.0,
+              "pick_count": 4,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "underdogs": [
+                  1,
+                  8
+                ]
+              }
+            }
+          ],
+          "source": "tally"
+        },
+        {
+          "bet_type": "method_of_victory",
+          "label": "Method of Victory",
+          "total_weight": 142.5,
+          "pick_count": 57,
+          "options": [
+            {
+              "selection": "Ethyn Ewing by Decision",
+              "consensus_pct": 64.9,
+              "weight": 92.5,
+              "pick_count": 37,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "method": [
+                  4,
+                  6
+                ]
+              }
+            },
+            {
+              "selection": "Ethyn Ewing by KO/TKO",
+              "consensus_pct": 31.6,
+              "weight": 45.0,
+              "pick_count": 18,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "method": [
+                  2,
+                  6
+                ]
+              }
+            },
+            {
+              "selection": "Kyler Phillips by Decision",
+              "consensus_pct": 3.5,
+              "weight": 5.0,
+              "pick_count": 2,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            }
+          ],
+          "source": "tally"
+        }
+      ],
+      "source": "tally",
+      "card_order": 7,
+      "notes": [
+        "Bantamweight prelim headliner. Not one channel picked a submission."
+      ],
+      "tally_source": {
+        "file": "ufc-335-oliveira-vs-lopes.json",
+        "url": "",
+        "event_name": "UFC 335: Oliveira vs. Lopes"
+      },
+      "board_odds": {
+        "source": "tracker tally",
+        "video_id": "",
+        "a": {
+          "moneyline": "+225"
+        },
+        "b": {
+          "moneyline": "-280",
+          "decision": "+115",
+          "ko_tko": "+230"
+        }
+      }
+    },
+    {
+      "fight_id": "hooper|padilla",
+      "display": "Chase Hooper vs Chris Padilla",
+      "fighter_a": "Chase Hooper",
+      "fighter_b": "Chris Padilla",
+      "pick_count": 137,
+      "capper_count": 82,
+      "markets": [
+        {
+          "bet_type": "moneyline",
+          "label": "Moneyline",
+          "total_weight": 205.0,
+          "pick_count": 82,
+          "options": [
+            {
+              "selection": "Chris Padilla",
+              "consensus_pct": 92.7,
+              "weight": 190.0,
+              "pick_count": 76,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "predictors": [
+                  8,
+                  8
+                ],
+                "favorites": [
+                  6,
+                  6
+                ]
+              }
+            },
+            {
+              "selection": "Chase Hooper",
+              "consensus_pct": 7.3,
+              "weight": 15.0,
+              "pick_count": 6,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "underdogs": [
+                  1,
+                  8
+                ]
+              }
+            }
+          ],
+          "source": "tally"
+        },
+        {
+          "bet_type": "method_of_victory",
+          "label": "Method of Victory",
+          "total_weight": 137.5,
+          "pick_count": 55,
+          "options": [
+            {
+              "selection": "Chris Padilla by KO/TKO",
+              "consensus_pct": 87.3,
+              "weight": 120.0,
+              "pick_count": 48,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "method": [
+                  5,
+                  6
+                ]
+              }
+            },
+            {
+              "selection": "Chris Padilla by Decision",
+              "consensus_pct": 7.3,
+              "weight": 10.0,
+              "pick_count": 4,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -599,10 +762,10 @@
               "source": "tally"
             },
             {
-              "selection": "Abdul Hussein by Submission",
-              "consensus_pct": 14.5,
-              "weight": 20.0,
-              "pick_count": 8,
+              "selection": "Chase Hooper by Decision",
+              "consensus_pct": 3.6,
+              "weight": 5.0,
+              "pick_count": 2,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -610,7 +773,7 @@
               "source": "tally"
             },
             {
-              "selection": "Hecher Sosa by KO/TKO",
+              "selection": "Chase Hooper by Submission",
               "consensus_pct": 1.8,
               "weight": 2.5,
               "pick_count": 1,
@@ -627,44 +790,44 @@
       "source": "tally",
       "card_order": 6,
       "notes": [
-        "Bantamweight. The host's first best bet: 7 of 8 best predictors and best favorite-pickers on Hussein, and his decision pays +195 against a -185 moneyline."
+        "Lightweight. The host's favourite bet on the card: Padilla is 100% of the best predictors and best favorite-pickers, 87% of the method votes are his KO, and that pays +165 against a -185 moneyline."
       ],
       "tally_source": {
-        "file": "ufc-saudi-arabia-adesanya-vs-kopylov.json",
+        "file": "ufc-335-oliveira-vs-lopes.json",
         "url": "",
-        "event_name": "UFC Fight Night: Adesanya vs. Kopylov"
+        "event_name": "UFC 335: Oliveira vs. Lopes"
       },
       "board_odds": {
         "source": "tracker tally",
         "video_id": "",
         "a": {
-          "moneyline": "-185",
-          "decision": "+195"
+          "moneyline": "+150"
         },
         "b": {
-          "moneyline": "+155"
+          "moneyline": "-185",
+          "ko_tko": "+165"
         }
       }
     },
     {
-      "fight_id": "chokheli|dulatov",
-      "display": "Levan Chokheli vs Islam Dulatov",
-      "fighter_a": "Levan Chokheli",
-      "fighter_b": "Islam Dulatov",
-      "pick_count": 137,
-      "capper_count": 82,
+      "fight_id": "johnson|moreno",
+      "display": "Brandon Moreno vs Charles Johnson",
+      "fighter_a": "Brandon Moreno",
+      "fighter_b": "Charles Johnson",
+      "pick_count": 140,
+      "capper_count": 81,
       "markets": [
         {
           "bet_type": "moneyline",
           "label": "Moneyline",
-          "total_weight": 205.0,
-          "pick_count": 82,
+          "total_weight": 202.5,
+          "pick_count": 81,
           "options": [
             {
-              "selection": "Islam Dulatov",
-              "consensus_pct": 86.6,
-              "weight": 177.5,
-              "pick_count": 71,
+              "selection": "Brandon Moreno",
+              "consensus_pct": 72.8,
+              "weight": 147.5,
+              "pick_count": 59,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -672,24 +835,287 @@
               "source": "tally",
               "sharp": {
                 "predictors": [
-                  7,
+                  6,
                   8
                 ],
                 "favorites": [
-                  7,
-                  8
-                ],
-                "underdogs": [
-                  7,
-                  8
+                  4,
+                  6
                 ]
               }
             },
             {
-              "selection": "Levan Chokheli",
-              "consensus_pct": 13.4,
-              "weight": 27.5,
-              "pick_count": 11,
+              "selection": "Charles Johnson",
+              "consensus_pct": 27.2,
+              "weight": 55.0,
+              "pick_count": 22,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "underdogs": [
+                  2,
+                  8
+                ]
+              }
+            }
+          ],
+          "source": "tally"
+        },
+        {
+          "bet_type": "method_of_victory",
+          "label": "Method of Victory",
+          "total_weight": 147.5,
+          "pick_count": 59,
+          "options": [
+            {
+              "selection": "Brandon Moreno by Decision",
+              "consensus_pct": 61.0,
+              "weight": 90.0,
+              "pick_count": 36,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "method": [
+                  4,
+                  6
+                ]
+              }
+            },
+            {
+              "selection": "Charles Johnson by Decision",
+              "consensus_pct": 27.1,
+              "weight": 40.0,
+              "pick_count": 16,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            },
+            {
+              "selection": "Brandon Moreno by KO/TKO",
+              "consensus_pct": 6.8,
+              "weight": 10.0,
+              "pick_count": 4,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            },
+            {
+              "selection": "Charles Johnson by KO/TKO",
+              "consensus_pct": 5.1,
+              "weight": 7.5,
+              "pick_count": 3,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            }
+          ],
+          "source": "tally"
+        }
+      ],
+      "source": "tally",
+      "card_order": 10,
+      "notes": [
+        "Flyweight. 88% of the method votes are a decision and not one is a submission."
+      ],
+      "tally_source": {
+        "file": "ufc-335-oliveira-vs-lopes.json",
+        "url": "",
+        "event_name": "UFC 335: Oliveira vs. Lopes"
+      },
+      "board_odds": {
+        "source": "tracker tally",
+        "video_id": "",
+        "a": {
+          "moneyline": "-240",
+          "decision": "-130"
+        },
+        "b": {
+          "moneyline": "+195"
+        }
+      }
+    },
+    {
+      "fight_id": "dyer|hill",
+      "display": "Angela Hill vs Shanelle Dyer",
+      "fighter_a": "Angela Hill",
+      "fighter_b": "Shanelle Dyer",
+      "pick_count": 136,
+      "capper_count": 80,
+      "markets": [
+        {
+          "bet_type": "moneyline",
+          "label": "Moneyline",
+          "total_weight": 200.0,
+          "pick_count": 80,
+          "options": [
+            {
+              "selection": "Shanelle Dyer",
+              "consensus_pct": 87.5,
+              "weight": 175.0,
+              "pick_count": 70,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "predictors": [
+                  6,
+                  8
+                ],
+                "favorites": [
+                  5,
+                  6
+                ]
+              }
+            },
+            {
+              "selection": "Angela Hill",
+              "consensus_pct": 12.5,
+              "weight": 25.0,
+              "pick_count": 10,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "underdogs": [
+                  3,
+                  8
+                ]
+              }
+            }
+          ],
+          "source": "tally"
+        },
+        {
+          "bet_type": "method_of_victory",
+          "label": "Method of Victory",
+          "total_weight": 140.0,
+          "pick_count": 56,
+          "options": [
+            {
+              "selection": "Shanelle Dyer by Decision",
+              "consensus_pct": 87.5,
+              "weight": 122.5,
+              "pick_count": 49,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "method": [
+                  5,
+                  6
+                ]
+              }
+            },
+            {
+              "selection": "Angela Hill by Decision",
+              "consensus_pct": 7.1,
+              "weight": 10.0,
+              "pick_count": 4,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            },
+            {
+              "selection": "Shanelle Dyer by KO/TKO",
+              "consensus_pct": 5.4,
+              "weight": 7.5,
+              "pick_count": 3,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            }
+          ],
+          "source": "tally"
+        }
+      ],
+      "source": "tally",
+      "card_order": 1,
+      "notes": [
+        "Women's strawweight. Hill is 41 and has 30 UFC fights; not one channel picked a submission, and 95% of the method votes are a decision."
+      ],
+      "tally_source": {
+        "file": "ufc-335-oliveira-vs-lopes.json",
+        "url": "",
+        "event_name": "UFC 335: Oliveira vs. Lopes"
+      },
+      "board_odds": {
+        "source": "tracker tally",
+        "video_id": "",
+        "a": {
+          "moneyline": "+215"
+        },
+        "b": {
+          "moneyline": "-265",
+          "decision": "-107"
+        }
+      }
+    },
+    {
+      "fight_id": "gutierrez|haddon",
+      "display": "Chris Gutierrez vs Cody Haddon",
+      "fighter_a": "Chris Gutierrez",
+      "fighter_b": "Cody Haddon",
+      "pick_count": 136,
+      "capper_count": 80,
+      "markets": [
+        {
+          "bet_type": "moneyline",
+          "label": "Moneyline",
+          "total_weight": 200.0,
+          "pick_count": 80,
+          "options": [
+            {
+              "selection": "Cody Haddon",
+              "consensus_pct": 92.5,
+              "weight": 185.0,
+              "pick_count": 74,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "predictors": [
+                  8,
+                  8
+                ],
+                "favorites": [
+                  6,
+                  6
+                ],
+                "underdogs": [
+                  7,
+                  7
+                ]
+              }
+            },
+            {
+              "selection": "Chris Gutierrez",
+              "consensus_pct": 7.5,
+              "weight": 15.0,
+              "pick_count": 6,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -702,14 +1128,14 @@
         {
           "bet_type": "method_of_victory",
           "label": "Method of Victory",
-          "total_weight": 137.5,
-          "pick_count": 55,
+          "total_weight": 140.0,
+          "pick_count": 56,
           "options": [
             {
-              "selection": "Islam Dulatov by KO/TKO",
-              "consensus_pct": 81.8,
-              "weight": 112.5,
-              "pick_count": 45,
+              "selection": "Cody Haddon by Decision",
+              "consensus_pct": 76.8,
+              "weight": 107.5,
+              "pick_count": 43,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -717,16 +1143,16 @@
               "source": "tally",
               "sharp": {
                 "method": [
-                  4,
+                  3,
                   5
                 ]
               }
             },
             {
-              "selection": "Levan Chokheli by KO/TKO",
-              "consensus_pct": 9.1,
-              "weight": 12.5,
-              "pick_count": 5,
+              "selection": "Cody Haddon by KO/TKO",
+              "consensus_pct": 10.7,
+              "weight": 15.0,
+              "pick_count": 6,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -734,29 +1160,24 @@
               "source": "tally"
             },
             {
-              "selection": "Levan Chokheli by Decision",
-              "consensus_pct": 3.6,
-              "weight": 5.0,
-              "pick_count": 2,
+              "selection": "Cody Haddon by Submission",
+              "consensus_pct": 10.7,
+              "weight": 15.0,
+              "pick_count": 6,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
               "cappers": [],
-              "source": "tally"
+              "source": "tally",
+              "sharp": {
+                "method": [
+                  2,
+                  5
+                ]
+              }
             },
             {
-              "selection": "Islam Dulatov by Decision",
-              "consensus_pct": 3.6,
-              "weight": 5.0,
-              "pick_count": 2,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Islam Dulatov by Submission",
+              "selection": "Chris Gutierrez by Decision",
               "consensus_pct": 1.8,
               "weight": 2.5,
               "pick_count": 1,
@@ -771,46 +1192,47 @@
         }
       ],
       "source": "tally",
-      "card_order": 10,
+      "card_order": 5,
       "notes": [
-        "Welterweight. The host's third best bet: Dulatov is 87% of the field and 7 of 8 on every panel, and his KO pays +115 against a -165 moneyline. 82% of all method votes are that KO."
+        "Bantamweight. Every panel is 100% on Haddon. The two best method predictors taking his submission are betting against a +735 line — the longest price any sharp backs on this card."
       ],
       "tally_source": {
-        "file": "ufc-saudi-arabia-adesanya-vs-kopylov.json",
+        "file": "ufc-335-oliveira-vs-lopes.json",
         "url": "",
-        "event_name": "UFC Fight Night: Adesanya vs. Kopylov"
+        "event_name": "UFC 335: Oliveira vs. Lopes"
       },
       "board_odds": {
         "source": "tracker tally",
         "video_id": "",
         "a": {
-          "moneyline": "+135"
+          "moneyline": "+275"
         },
         "b": {
-          "moneyline": "-165",
-          "ko_tko": "+115"
+          "moneyline": "-335",
+          "decision": "+120",
+          "submission": "+735"
         }
       }
     },
     {
-      "fight_id": "abdullaev|santos",
-      "display": "Mairon Santos vs Akbar Abdullaev",
-      "fighter_a": "Mairon Santos",
-      "fighter_b": "Akbar Abdullaev",
-      "pick_count": 136,
-      "capper_count": 82,
+      "fight_id": "cavalcanti|montague",
+      "display": "Jacqueline Cavalcanti vs Michelle Montague",
+      "fighter_a": "Jacqueline Cavalcanti",
+      "fighter_b": "Michelle Montague",
+      "pick_count": 132,
+      "capper_count": 78,
       "markets": [
         {
           "bet_type": "moneyline",
           "label": "Moneyline",
-          "total_weight": 205.0,
-          "pick_count": 82,
+          "total_weight": 195.0,
+          "pick_count": 78,
           "options": [
             {
-              "selection": "Akbar Abdullaev",
-              "consensus_pct": 91.5,
-              "weight": 187.5,
-              "pick_count": 75,
+              "selection": "Michelle Montague",
+              "consensus_pct": 64.1,
+              "weight": 125.0,
+              "pick_count": 50,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -818,20 +1240,20 @@
               "source": "tally",
               "sharp": {
                 "predictors": [
-                  8,
+                  5,
                   8
                 ],
                 "favorites": [
-                  8,
-                  8
+                  4,
+                  6
                 ]
               }
             },
             {
-              "selection": "Mairon Santos",
-              "consensus_pct": 8.5,
-              "weight": 17.5,
-              "pick_count": 7,
+              "selection": "Jacqueline Cavalcanti",
+              "consensus_pct": 35.9,
+              "weight": 70.0,
+              "pick_count": 28,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -839,7 +1261,7 @@
               "source": "tally",
               "sharp": {
                 "underdogs": [
-                  1,
+                  3,
                   8
                 ]
               }
@@ -854,10 +1276,154 @@
           "pick_count": 54,
           "options": [
             {
-              "selection": "Akbar Abdullaev by KO/TKO",
-              "consensus_pct": 61.1,
-              "weight": 82.5,
-              "pick_count": 33,
+              "selection": "Michelle Montague by Decision",
+              "consensus_pct": 53.7,
+              "weight": 72.5,
+              "pick_count": 29,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "method": [
+                  2,
+                  4
+                ]
+              }
+            },
+            {
+              "selection": "Jacqueline Cavalcanti by Decision",
+              "consensus_pct": 33.3,
+              "weight": 45.0,
+              "pick_count": 18,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "method": [
+                  2,
+                  4
+                ]
+              }
+            },
+            {
+              "selection": "Michelle Montague by Submission",
+              "consensus_pct": 9.3,
+              "weight": 12.5,
+              "pick_count": 5,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            },
+            {
+              "selection": "Jacqueline Cavalcanti by KO/TKO",
+              "consensus_pct": 3.7,
+              "weight": 5.0,
+              "pick_count": 2,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            }
+          ],
+          "source": "tally"
+        }
+      ],
+      "source": "tally",
+      "card_order": 3,
+      "notes": [
+        "Women's bantamweight. Every best method predictor expects the scorecards, split 2-2 on who wins them."
+      ],
+      "tally_source": {
+        "file": "ufc-335-oliveira-vs-lopes.json",
+        "url": "",
+        "event_name": "UFC 335: Oliveira vs. Lopes"
+      },
+      "board_odds": {
+        "source": "tracker tally",
+        "video_id": "",
+        "a": {
+          "moneyline": "+135",
+          "decision": "+195"
+        },
+        "b": {
+          "moneyline": "-165",
+          "decision": "+180"
+        }
+      }
+    },
+    {
+      "fight_id": "conceicao|rojas",
+      "display": "Roque Conceicao vs Nilson Rojas",
+      "fighter_a": "Roque Conceicao",
+      "fighter_b": "Nilson Rojas",
+      "pick_count": 127,
+      "capper_count": 78,
+      "markets": [
+        {
+          "bet_type": "moneyline",
+          "label": "Moneyline",
+          "total_weight": 195.0,
+          "pick_count": 78,
+          "options": [
+            {
+              "selection": "Roque Conceicao",
+              "consensus_pct": 87.2,
+              "weight": 170.0,
+              "pick_count": 68,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "predictors": [
+                  7,
+                  8
+                ],
+                "favorites": [
+                  6,
+                  6
+                ]
+              }
+            },
+            {
+              "selection": "Nilson Rojas",
+              "consensus_pct": 12.8,
+              "weight": 25.0,
+              "pick_count": 10,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "underdogs": [
+                  2,
+                  8
+                ]
+              }
+            }
+          ],
+          "source": "tally"
+        },
+        {
+          "bet_type": "method_of_victory",
+          "label": "Method of Victory",
+          "total_weight": 122.5,
+          "pick_count": 49,
+          "options": [
+            {
+              "selection": "Roque Conceicao by KO/TKO",
+              "consensus_pct": 32.7,
+              "weight": 40.0,
+              "pick_count": 16,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -871,10 +1437,10 @@
               }
             },
             {
-              "selection": "Akbar Abdullaev by Decision",
-              "consensus_pct": 25.9,
-              "weight": 35.0,
-              "pick_count": 14,
+              "selection": "Roque Conceicao by Submission",
+              "consensus_pct": 32.7,
+              "weight": 40.0,
+              "pick_count": 16,
               "avg_confidence": 5.0,
               "stated_pick_count": 0,
               "stated_avg_confidence": 0.0,
@@ -882,8 +1448,19 @@
               "source": "tally"
             },
             {
-              "selection": "Akbar Abdullaev by Submission",
-              "consensus_pct": 7.4,
+              "selection": "Roque Conceicao by Decision",
+              "consensus_pct": 20.4,
+              "weight": 25.0,
+              "pick_count": 10,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            },
+            {
+              "selection": "Nilson Rojas by Decision",
+              "consensus_pct": 8.2,
               "weight": 10.0,
               "pick_count": 4,
               "avg_confidence": 5.0,
@@ -893,8 +1470,284 @@
               "source": "tally"
             },
             {
-              "selection": "Mairon Santos by Decision",
-              "consensus_pct": 3.7,
+              "selection": "Nilson Rojas by KO/TKO",
+              "consensus_pct": 6.1,
+              "weight": 7.5,
+              "pick_count": 3,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            }
+          ],
+          "source": "tally"
+        }
+      ],
+      "source": "tally",
+      "card_order": 0,
+      "notes": [
+        "Flyweight; Conceicao's UFC debut. The host's first best bet, though he said he would stay on the moneyline until more method picks land.",
+        "FLAG — the host gave this method split without stating its total, so the usual reconciliation check could not run; 49 is the sum of the counts he read out."
+      ],
+      "tally_source": {
+        "file": "ufc-335-oliveira-vs-lopes.json",
+        "url": "",
+        "event_name": "UFC 335: Oliveira vs. Lopes"
+      },
+      "board_odds": {
+        "source": "tracker tally",
+        "video_id": "",
+        "a": {
+          "moneyline": "-220",
+          "ko_tko": "+275",
+          "decision": "+275"
+        },
+        "b": {
+          "moneyline": "+180"
+        }
+      }
+    },
+    {
+      "fight_id": "wellmaker|yannis",
+      "display": "Malcolm Wellmaker vs John Yannis",
+      "fighter_a": "Malcolm Wellmaker",
+      "fighter_b": "John Yannis",
+      "pick_count": 131,
+      "capper_count": 77,
+      "markets": [
+        {
+          "bet_type": "moneyline",
+          "label": "Moneyline",
+          "total_weight": 192.5,
+          "pick_count": 77,
+          "options": [
+            {
+              "selection": "Malcolm Wellmaker",
+              "consensus_pct": 59.7,
+              "weight": 115.0,
+              "pick_count": 46,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "predictors": [
+                  6,
+                  8
+                ],
+                "favorites": [
+                  4,
+                  6
+                ]
+              }
+            },
+            {
+              "selection": "John Yannis",
+              "consensus_pct": 40.3,
+              "weight": 77.5,
+              "pick_count": 31,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "underdogs": [
+                  1,
+                  7
+                ]
+              }
+            }
+          ],
+          "source": "tally"
+        },
+        {
+          "bet_type": "method_of_victory",
+          "label": "Method of Victory",
+          "total_weight": 135.0,
+          "pick_count": 54,
+          "options": [
+            {
+              "selection": "Malcolm Wellmaker by KO/TKO",
+              "consensus_pct": 44.4,
+              "weight": 60.0,
+              "pick_count": 24,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "method": [
+                  3,
+                  6
+                ]
+              }
+            },
+            {
+              "selection": "John Yannis by Decision",
+              "consensus_pct": 22.2,
+              "weight": 30.0,
+              "pick_count": 12,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            },
+            {
+              "selection": "Malcolm Wellmaker by Decision",
+              "consensus_pct": 16.7,
+              "weight": 22.5,
+              "pick_count": 9,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "method": [
+                  2,
+                  6
+                ]
+              }
+            },
+            {
+              "selection": "John Yannis by KO/TKO",
+              "consensus_pct": 16.7,
+              "weight": 22.5,
+              "pick_count": 9,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            }
+          ],
+          "source": "tally"
+        }
+      ],
+      "source": "tally",
+      "card_order": 2,
+      "notes": [
+        "Featherweight. Wellmaker is favoured off a three-fight losing streak; not one channel picked a submission."
+      ],
+      "tally_source": {
+        "file": "ufc-335-oliveira-vs-lopes.json",
+        "url": "",
+        "event_name": "UFC 335: Oliveira vs. Lopes"
+      },
+      "board_odds": {
+        "source": "tracker tally",
+        "video_id": "",
+        "a": {
+          "moneyline": "-155",
+          "ko_tko": "+170",
+          "decision": "+305"
+        },
+        "b": {
+          "moneyline": "+130"
+        }
+      }
+    },
+    {
+      "fight_id": "gordon|green",
+      "display": "King Green vs Jared Gordon",
+      "fighter_a": "King Green",
+      "fighter_b": "Jared Gordon",
+      "pick_count": 126,
+      "capper_count": 76,
+      "markets": [
+        {
+          "bet_type": "moneyline",
+          "label": "Moneyline",
+          "total_weight": 190.0,
+          "pick_count": 76,
+          "options": [
+            {
+              "selection": "King Green",
+              "consensus_pct": 93.4,
+              "weight": 177.5,
+              "pick_count": 71,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "predictors": [
+                  8,
+                  8
+                ],
+                "favorites": [
+                  6,
+                  6
+                ],
+                "underdogs": [
+                  7,
+                  7
+                ]
+              }
+            },
+            {
+              "selection": "Jared Gordon",
+              "consensus_pct": 6.6,
+              "weight": 12.5,
+              "pick_count": 5,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            }
+          ],
+          "source": "tally"
+        },
+        {
+          "bet_type": "method_of_victory",
+          "label": "Method of Victory",
+          "total_weight": 125.0,
+          "pick_count": 50,
+          "options": [
+            {
+              "selection": "King Green by KO/TKO",
+              "consensus_pct": 46.0,
+              "weight": 57.5,
+              "pick_count": 23,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "method": [
+                  2,
+                  5
+                ]
+              }
+            },
+            {
+              "selection": "King Green by Decision",
+              "consensus_pct": 44.0,
+              "weight": 55.0,
+              "pick_count": 22,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally",
+              "sharp": {
+                "method": [
+                  3,
+                  5
+                ]
+              }
+            },
+            {
+              "selection": "King Green by Submission",
+              "consensus_pct": 4.0,
               "weight": 5.0,
               "pick_count": 2,
               "avg_confidence": 5.0,
@@ -904,8 +1757,19 @@
               "source": "tally"
             },
             {
-              "selection": "Mairon Santos by KO/TKO",
-              "consensus_pct": 1.9,
+              "selection": "Jared Gordon by Decision",
+              "consensus_pct": 4.0,
+              "weight": 5.0,
+              "pick_count": 2,
+              "avg_confidence": 5.0,
+              "stated_pick_count": 0,
+              "stated_avg_confidence": 0.0,
+              "cappers": [],
+              "source": "tally"
+            },
+            {
+              "selection": "Jared Gordon by KO/TKO",
+              "consensus_pct": 2.0,
               "weight": 2.5,
               "pick_count": 1,
               "avg_confidence": 5.0,
@@ -921,1143 +1785,25 @@
       "source": "tally",
       "card_order": 9,
       "notes": [
-        "Lightweight; Abdullaev's UFC debut and the biggest favorite on the card at -325. All 8 best predictors and all 8 best favorite-pickers are on him."
+        "165 lb catchweight, and a rematch — their 2023 bout was a no contest after a clash of heads.",
+        "Every panel is 100% on Green but the method splits almost evenly, 23 KO against 22 decision. The host suggested splitting a bet across both rather than taking the moneyline.",
+        "He gave Green's moneyline as -214 here and -240 in his best-bets segment; -214 is used."
       ],
       "tally_source": {
-        "file": "ufc-saudi-arabia-adesanya-vs-kopylov.json",
+        "file": "ufc-335-oliveira-vs-lopes.json",
         "url": "",
-        "event_name": "UFC Fight Night: Adesanya vs. Kopylov"
+        "event_name": "UFC 335: Oliveira vs. Lopes"
       },
       "board_odds": {
         "source": "tracker tally",
         "video_id": "",
         "a": {
-          "moneyline": "+260"
-        },
-        "b": {
-          "moneyline": "-325",
-          "ko_tko": "-110"
-        }
-      }
-    },
-    {
-      "fight_id": "riley|santos",
-      "display": "Luke Riley vs Gabriel Santos",
-      "fighter_a": "Luke Riley",
-      "fighter_b": "Gabriel Santos",
-      "pick_count": 136,
-      "capper_count": 82,
-      "markets": [
-        {
-          "bet_type": "moneyline",
-          "label": "Moneyline",
-          "total_weight": 205.0,
-          "pick_count": 82,
-          "options": [
-            {
-              "selection": "Luke Riley",
-              "consensus_pct": 78.0,
-              "weight": 160.0,
-              "pick_count": 64,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "predictors": [
-                  4,
-                  8
-                ],
-                "favorites": [
-                  4,
-                  8
-                ],
-                "underdogs": [
-                  4,
-                  8
-                ]
-              }
-            },
-            {
-              "selection": "Gabriel Santos",
-              "consensus_pct": 22.0,
-              "weight": 45.0,
-              "pick_count": 18,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "predictors": [
-                  4,
-                  8
-                ],
-                "favorites": [
-                  4,
-                  8
-                ],
-                "underdogs": [
-                  4,
-                  8
-                ]
-              }
-            }
-          ],
-          "source": "tally"
-        },
-        {
-          "bet_type": "method_of_victory",
-          "label": "Method of Victory",
-          "total_weight": 135.0,
-          "pick_count": 54,
-          "options": [
-            {
-              "selection": "Luke Riley by KO/TKO",
-              "consensus_pct": 57.4,
-              "weight": 77.5,
-              "pick_count": 31,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Luke Riley by Decision",
-              "consensus_pct": 24.1,
-              "weight": 32.5,
-              "pick_count": 13,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Gabriel Santos by Decision",
-              "consensus_pct": 18.5,
-              "weight": 25.0,
-              "pick_count": 10,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "method": [
-                  3,
-                  5
-                ]
-              }
-            }
-          ],
-          "source": "tally"
-        }
-      ],
-      "source": "tally",
-      "card_order": 11,
-      "notes": [
-        "Featherweight. The field is 78% Riley while every sharp panel is split exactly 4-4 and 3 of 5 best method predictors have Santos by decision. Not one channel picked a submission.",
-        "The host called a Riley win the oddsmakers' likeliest outcome at +195 without saying by which method, so no method price is recorded."
-      ],
-      "tally_source": {
-        "file": "ufc-saudi-arabia-adesanya-vs-kopylov.json",
-        "url": "",
-        "event_name": "UFC Fight Night: Adesanya vs. Kopylov"
-      },
-      "board_odds": {
-        "source": "tracker tally",
-        "video_id": "",
-        "a": {
-          "moneyline": "-130"
-        },
-        "b": {
-          "moneyline": "+105"
-        }
-      }
-    },
-    {
-      "fight_id": "amosov|garry",
-      "display": "Ian Machado Garry vs Yaroslav Amosov",
-      "fighter_a": "Ian Machado Garry",
-      "fighter_b": "Yaroslav Amosov",
-      "pick_count": 136,
-      "capper_count": 82,
-      "markets": [
-        {
-          "bet_type": "moneyline",
-          "label": "Moneyline",
-          "total_weight": 205.0,
-          "pick_count": 82,
-          "options": [
-            {
-              "selection": "Ian Machado Garry",
-              "consensus_pct": 72.0,
-              "weight": 147.5,
-              "pick_count": 59,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "predictors": [
-                  4,
-                  8
-                ],
-                "favorites": [
-                  4,
-                  8
-                ],
-                "underdogs": [
-                  4,
-                  8
-                ]
-              }
-            },
-            {
-              "selection": "Yaroslav Amosov",
-              "consensus_pct": 28.0,
-              "weight": 57.5,
-              "pick_count": 23,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "predictors": [
-                  4,
-                  8
-                ],
-                "favorites": [
-                  4,
-                  8
-                ],
-                "underdogs": [
-                  4,
-                  8
-                ]
-              }
-            }
-          ],
-          "source": "tally"
-        },
-        {
-          "bet_type": "method_of_victory",
-          "label": "Method of Victory",
-          "total_weight": 135.0,
-          "pick_count": 54,
-          "options": [
-            {
-              "selection": "Ian Machado Garry by Decision",
-              "consensus_pct": 63.0,
-              "weight": 85.0,
-              "pick_count": 34,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "method": [
-                  3,
-                  5
-                ]
-              }
-            },
-            {
-              "selection": "Ian Machado Garry by KO/TKO",
-              "consensus_pct": 14.8,
-              "weight": 20.0,
-              "pick_count": 8,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Yaroslav Amosov by Decision",
-              "consensus_pct": 13.0,
-              "weight": 17.5,
-              "pick_count": 7,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Yaroslav Amosov by Submission",
-              "consensus_pct": 9.3,
-              "weight": 12.5,
-              "pick_count": 5,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            }
-          ],
-          "source": "tally"
-        }
-      ],
-      "source": "tally",
-      "card_order": 12,
-      "notes": [
-        "Welterweight co-main, five rounds. Like the Riley fight: 72% of the field on Garry, every sharp panel split 4-4. Amosov is 30-1."
-      ],
-      "tally_source": {
-        "file": "ufc-saudi-arabia-adesanya-vs-kopylov.json",
-        "url": "",
-        "event_name": "UFC Fight Night: Adesanya vs. Kopylov"
-      },
-      "board_odds": {
-        "source": "tracker tally",
-        "video_id": "",
-        "a": {
-          "moneyline": "-170",
-          "decision": "+130"
-        },
-        "b": {
-          "moneyline": "+140"
-        }
-      }
-    },
-    {
-      "fight_id": "cutelaba|tuchalov",
-      "display": "Magomed Tuchalov vs Ion Cutelaba",
-      "fighter_a": "Magomed Tuchalov",
-      "fighter_b": "Ion Cutelaba",
-      "pick_count": 133,
-      "capper_count": 82,
-      "markets": [
-        {
-          "bet_type": "moneyline",
-          "label": "Moneyline",
-          "total_weight": 205.0,
-          "pick_count": 82,
-          "options": [
-            {
-              "selection": "Magomed Tuchalov",
-              "consensus_pct": 58.5,
-              "weight": 120.0,
-              "pick_count": 48,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "predictors": [
-                  5,
-                  8
-                ],
-                "favorites": [
-                  5,
-                  8
-                ]
-              }
-            },
-            {
-              "selection": "Ion Cutelaba",
-              "consensus_pct": 41.5,
-              "weight": 85.0,
-              "pick_count": 34,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "underdogs": [
-                  4,
-                  8
-                ]
-              }
-            }
-          ],
-          "source": "tally"
-        },
-        {
-          "bet_type": "method_of_victory",
-          "label": "Method of Victory",
-          "total_weight": 127.5,
-          "pick_count": 51,
-          "options": [
-            {
-              "selection": "Magomed Tuchalov by Decision",
-              "consensus_pct": 31.4,
-              "weight": 40.0,
-              "pick_count": 16,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "method": [
-                  3,
-                  5
-                ]
-              }
-            },
-            {
-              "selection": "Magomed Tuchalov by KO/TKO",
-              "consensus_pct": 29.4,
-              "weight": 37.5,
-              "pick_count": 15,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Ion Cutelaba by Submission",
-              "consensus_pct": 19.6,
-              "weight": 25.0,
-              "pick_count": 10,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Ion Cutelaba by Decision",
-              "consensus_pct": 11.8,
-              "weight": 15.0,
-              "pick_count": 6,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Ion Cutelaba by KO/TKO",
-              "consensus_pct": 7.8,
-              "weight": 10.0,
-              "pick_count": 4,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            }
-          ],
-          "source": "tally"
-        }
-      ],
-      "source": "tally",
-      "card_order": 8,
-      "notes": [
-        "Light heavyweight; opens the main card.",
-        "FLAG — the host gave this method split without stating its total, so the usual reconciliation check could not run; 51 is the sum of the counts he read out.",
-        "The oddsmakers rate a Tuchalov submission at +305 second-likeliest; not one channel picked it."
-      ],
-      "tally_source": {
-        "file": "ufc-saudi-arabia-adesanya-vs-kopylov.json",
-        "url": "",
-        "event_name": "UFC Fight Night: Adesanya vs. Kopylov"
-      },
-      "board_odds": {
-        "source": "tracker tally",
-        "video_id": "",
-        "a": {
-          "moneyline": "-180",
-          "ko_tko": "+250",
-          "submission": "+305"
-        },
-        "b": {
-          "moneyline": "+150"
-        }
-      }
-    },
-    {
-      "fight_id": "gnizditskiy|satybaldiev",
-      "display": "Uran Satybaldiev vs Ivan Gnizditskiy",
-      "fighter_a": "Uran Satybaldiev",
-      "fighter_b": "Ivan Gnizditskiy",
-      "pick_count": 128,
-      "capper_count": 82,
-      "markets": [
-        {
-          "bet_type": "moneyline",
-          "label": "Moneyline",
-          "total_weight": 205.0,
-          "pick_count": 82,
-          "options": [
-            {
-              "selection": "Uran Satybaldiev",
-              "consensus_pct": 57.3,
-              "weight": 117.5,
-              "pick_count": 47,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "predictors": [
-                  6,
-                  8
-                ],
-                "favorites": [
-                  6,
-                  8
-                ],
-                "underdogs": [
-                  7,
-                  8
-                ]
-              }
-            },
-            {
-              "selection": "Ivan Gnizditskiy",
-              "consensus_pct": 42.7,
-              "weight": 87.5,
-              "pick_count": 35,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "underdogs": [
-                  1,
-                  8
-                ]
-              }
-            }
-          ],
-          "source": "tally"
-        },
-        {
-          "bet_type": "method_of_victory",
-          "label": "Method of Victory",
-          "total_weight": 115.0,
-          "pick_count": 46,
-          "options": [
-            {
-              "selection": "Ivan Gnizditskiy by KO/TKO",
-              "consensus_pct": 34.8,
-              "weight": 40.0,
-              "pick_count": 16,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Uran Satybaldiev by KO/TKO",
-              "consensus_pct": 28.3,
-              "weight": 32.5,
-              "pick_count": 13,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "method": [
-                  4,
-                  4
-                ]
-              }
-            },
-            {
-              "selection": "Uran Satybaldiev by Submission",
-              "consensus_pct": 15.2,
-              "weight": 17.5,
-              "pick_count": 7,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Uran Satybaldiev by Decision",
-              "consensus_pct": 15.2,
-              "weight": 17.5,
-              "pick_count": 7,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Ivan Gnizditskiy by Decision",
-              "consensus_pct": 4.3,
-              "weight": 5.0,
-              "pick_count": 2,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Ivan Gnizditskiy by Submission",
-              "consensus_pct": 2.2,
-              "weight": 2.5,
-              "pick_count": 1,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            }
-          ],
-          "source": "tally"
-        }
-      ],
-      "source": "tally",
-      "card_order": 7,
-      "notes": [
-        "Light heavyweight prelim headliner; Gnizditskiy's UFC debut at 7-0.",
-        "The host's second best bet: every panel on Satybaldiev, all 4 best method predictors on his KO at +255. The field's single most-picked method is the other man's KO, and the oddsmakers price the two within five cents of each other."
-      ],
-      "tally_source": {
-        "file": "ufc-saudi-arabia-adesanya-vs-kopylov.json",
-        "url": "",
-        "event_name": "UFC Fight Night: Adesanya vs. Kopylov"
-      },
-      "board_odds": {
-        "source": "tracker tally",
-        "video_id": "",
-        "a": {
-          "moneyline": "-145",
-          "ko_tko": "+255"
-        },
-        "b": {
-          "moneyline": "+125",
-          "ko_tko": "+250"
-        }
-      }
-    },
-    {
-      "fight_id": "brener|rebecki",
-      "display": "Mateusz Rebecki vs Elves Brener",
-      "fighter_a": "Mateusz Rebecki",
-      "fighter_b": "Elves Brener",
-      "pick_count": 130,
-      "capper_count": 80,
-      "markets": [
-        {
-          "bet_type": "moneyline",
-          "label": "Moneyline",
-          "total_weight": 200.0,
-          "pick_count": 80,
-          "options": [
-            {
-              "selection": "Mateusz Rebecki",
-              "consensus_pct": 57.5,
-              "weight": 115.0,
-              "pick_count": 46,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "predictors": [
-                  4,
-                  8
-                ],
-                "favorites": [
-                  4,
-                  8
-                ]
-              }
-            },
-            {
-              "selection": "Elves Brener",
-              "consensus_pct": 42.5,
-              "weight": 85.0,
-              "pick_count": 34,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "predictors": [
-                  4,
-                  8
-                ],
-                "favorites": [
-                  4,
-                  8
-                ],
-                "underdogs": [
-                  5,
-                  8
-                ]
-              }
-            }
-          ],
-          "source": "tally"
-        },
-        {
-          "bet_type": "method_of_victory",
-          "label": "Method of Victory",
-          "total_weight": 125.0,
-          "pick_count": 50,
-          "options": [
-            {
-              "selection": "Mateusz Rebecki by Decision",
-              "consensus_pct": 58.0,
-              "weight": 72.5,
-              "pick_count": 29,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "method": [
-                  3,
-                  5
-                ]
-              }
-            },
-            {
-              "selection": "Elves Brener by Decision",
-              "consensus_pct": 20.0,
-              "weight": 25.0,
-              "pick_count": 10,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "method": [
-                  2,
-                  5
-                ]
-              }
-            },
-            {
-              "selection": "Elves Brener by KO/TKO",
-              "consensus_pct": 12.0,
-              "weight": 15.0,
-              "pick_count": 6,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Mateusz Rebecki by KO/TKO",
-              "consensus_pct": 6.0,
-              "weight": 7.5,
-              "pick_count": 3,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Elves Brener by Submission",
-              "consensus_pct": 4.0,
-              "weight": 5.0,
-              "pick_count": 2,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            }
-          ],
-          "source": "tally"
-        }
-      ],
-      "source": "tally",
-      "card_order": 5,
-      "notes": [
-        "Lightweight. The best predictors and best favorite-pickers split exactly 4-4, and every best method predictor expects the scorecards either way."
-      ],
-      "tally_source": {
-        "file": "ufc-saudi-arabia-adesanya-vs-kopylov.json",
-        "url": "",
-        "event_name": "UFC Fight Night: Adesanya vs. Kopylov"
-      },
-      "board_odds": {
-        "source": "tracker tally",
-        "video_id": "",
-        "a": {
-          "moneyline": "-130",
+          "moneyline": "-214",
+          "ko_tko": "+175",
           "decision": "+240"
         },
         "b": {
-          "moneyline": "+110",
-          "decision": "+310"
-        }
-      }
-    },
-    {
-      "fight_id": "duclos|rodrigues",
-      "display": "Modestino Rodrigues vs Matthieu Duclos",
-      "fighter_a": "Modestino Rodrigues",
-      "fighter_b": "Matthieu Duclos",
-      "pick_count": 129,
-      "capper_count": 78,
-      "markets": [
-        {
-          "bet_type": "moneyline",
-          "label": "Moneyline",
-          "total_weight": 195.0,
-          "pick_count": 78,
-          "options": [
-            {
-              "selection": "Matthieu Duclos",
-              "consensus_pct": 64.1,
-              "weight": 125.0,
-              "pick_count": 50,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "predictors": [
-                  6,
-                  8
-                ],
-                "favorites": [
-                  6,
-                  8
-                ]
-              }
-            },
-            {
-              "selection": "Modestino Rodrigues",
-              "consensus_pct": 35.9,
-              "weight": 70.0,
-              "pick_count": 28,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "underdogs": [
-                  2,
-                  8
-                ]
-              }
-            }
-          ],
-          "source": "tally"
-        },
-        {
-          "bet_type": "method_of_victory",
-          "label": "Method of Victory",
-          "total_weight": 127.5,
-          "pick_count": 51,
-          "options": [
-            {
-              "selection": "Matthieu Duclos by KO/TKO",
-              "consensus_pct": 52.9,
-              "weight": 67.5,
-              "pick_count": 27,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "method": [
-                  5,
-                  5
-                ]
-              }
-            },
-            {
-              "selection": "Modestino Rodrigues by KO/TKO",
-              "consensus_pct": 39.2,
-              "weight": 50.0,
-              "pick_count": 20,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Matthieu Duclos by Decision",
-              "consensus_pct": 7.8,
-              "weight": 10.0,
-              "pick_count": 4,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            }
-          ],
-          "source": "tally"
-        }
-      ],
-      "source": "tally",
-      "card_order": 4,
-      "notes": [
-        "Middleweight; Rodrigues's UFC debut. 92% of the method votes are a KO either way and all 5 best method predictors have Duclos landing it.",
-        "No method prices were read out for this bout."
-      ],
-      "tally_source": {
-        "file": "ufc-saudi-arabia-adesanya-vs-kopylov.json",
-        "url": "",
-        "event_name": "UFC Fight Night: Adesanya vs. Kopylov"
-      },
-      "board_odds": {
-        "source": "tracker tally",
-        "video_id": "",
-        "a": {
-          "moneyline": "+110"
-        },
-        "b": {
-          "moneyline": "-130"
-        }
-      }
-    },
-    {
-      "fight_id": "bryczek|daniyalbekov",
-      "display": "Anvarbek Daniyalbekov vs Robert Bryczek",
-      "fighter_a": "Anvarbek Daniyalbekov",
-      "fighter_b": "Robert Bryczek",
-      "pick_count": 106,
-      "capper_count": 65,
-      "markets": [
-        {
-          "bet_type": "moneyline",
-          "label": "Moneyline",
-          "total_weight": 162.5,
-          "pick_count": 65,
-          "options": [
-            {
-              "selection": "Anvarbek Daniyalbekov",
-              "consensus_pct": 89.2,
-              "weight": 145.0,
-              "pick_count": 58,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "predictors": [
-                  6,
-                  7
-                ],
-                "favorites": [
-                  6,
-                  7
-                ],
-                "underdogs": [
-                  6,
-                  7
-                ]
-              }
-            },
-            {
-              "selection": "Robert Bryczek",
-              "consensus_pct": 10.8,
-              "weight": 17.5,
-              "pick_count": 7,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            }
-          ],
-          "source": "tally"
-        },
-        {
-          "bet_type": "method_of_victory",
-          "label": "Method of Victory",
-          "total_weight": 102.5,
-          "pick_count": 41,
-          "options": [
-            {
-              "selection": "Anvarbek Daniyalbekov by Decision",
-              "consensus_pct": 56.1,
-              "weight": 57.5,
-              "pick_count": 23,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally",
-              "sharp": {
-                "method": [
-                  2,
-                  4
-                ]
-              }
-            },
-            {
-              "selection": "Anvarbek Daniyalbekov by KO/TKO",
-              "consensus_pct": 34.1,
-              "weight": 35.0,
-              "pick_count": 14,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Robert Bryczek by KO/TKO",
-              "consensus_pct": 4.9,
-              "weight": 5.0,
-              "pick_count": 2,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Robert Bryczek by Decision",
-              "consensus_pct": 4.9,
-              "weight": 5.0,
-              "pick_count": 2,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            }
-          ],
-          "source": "tally"
-        }
-      ],
-      "source": "tally",
-      "card_order": 0,
-      "notes": [
-        "Middleweight; Daniyalbekov's UFC debut. Added late, so only 65 channels and 41 method votes, and no method prices are posted yet.",
-        "The panels were part-reported here (7 of 8 in each), which is why they read out of 7."
-      ],
-      "tally_source": {
-        "file": "ufc-saudi-arabia-adesanya-vs-kopylov.json",
-        "url": "",
-        "event_name": "UFC Fight Night: Adesanya vs. Kopylov"
-      },
-      "board_odds": {
-        "source": "tracker tally",
-        "video_id": "",
-        "a": {
-          "moneyline": "-245"
-        },
-        "b": {
-          "moneyline": "+190"
-        }
-      }
-    },
-    {
-      "fight_id": "adesanya|kopylov",
-      "display": "Israel Adesanya vs Roman Kopylov",
-      "fighter_a": "Israel Adesanya",
-      "fighter_b": "Roman Kopylov",
-      "pick_count": 9,
-      "capper_count": 6,
-      "markets": [
-        {
-          "bet_type": "moneyline",
-          "label": "Moneyline",
-          "total_weight": 15.0,
-          "pick_count": 6,
-          "options": [
-            {
-              "selection": "Israel Adesanya",
-              "consensus_pct": 50.0,
-              "weight": 7.5,
-              "pick_count": 3,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Roman Kopylov",
-              "consensus_pct": 50.0,
-              "weight": 7.5,
-              "pick_count": 3,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            }
-          ],
-          "source": "tally"
-        },
-        {
-          "bet_type": "method_of_victory",
-          "label": "Method of Victory",
-          "total_weight": 7.5,
-          "pick_count": 3,
-          "options": [
-            {
-              "selection": "Israel Adesanya by Decision",
-              "consensus_pct": 66.7,
-              "weight": 5.0,
-              "pick_count": 2,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            },
-            {
-              "selection": "Roman Kopylov by KO/TKO",
-              "consensus_pct": 33.3,
-              "weight": 2.5,
-              "pick_count": 1,
-              "avg_confidence": 5.0,
-              "stated_pick_count": 0,
-              "stated_avg_confidence": 0.0,
-              "cappers": [],
-              "source": "tally"
-            }
-          ],
-          "source": "tally"
-        }
-      ],
-      "source": "tally",
-      "card_order": 13,
-      "notes": [
-        "Middleweight main event. Kopylov replaced Shara Magomedov, who withdrew ill, and the bout was announced an hour or two before the host recorded.",
-        "FLAG — this is almost no sample. Six channels on the winner, split 3-3, and three on the method. No best predictor and no best method predictor had posted, so no sharp panels are recorded and the 50% share rests on six votes. Treat it as a placeholder, not a consensus.",
-        "For what it is worth, against Magomedov the field had Adesanya at about 75%, the best predictors and best favorite-pickers 7 of 8, the best underdog-pickers 6 of 8, and 4 of 5 best method predictors had him by decision. That was a different opponent and is not counted here."
-      ],
-      "tally_source": {
-        "file": "ufc-saudi-arabia-adesanya-vs-kopylov.json",
-        "url": "",
-        "event_name": "UFC Fight Night: Adesanya vs. Kopylov"
-      },
-      "board_odds": {
-        "source": "tracker tally",
-        "video_id": "",
-        "a": {
-          "moneyline": "-155"
-        },
-        "b": {
-          "moneyline": "+140"
+          "moneyline": "+195"
         }
       }
     }
